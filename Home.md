@@ -78,4 +78,13 @@ https://www.academia.edu/31732167/Solar_Operated_Automatic_Seed_Sowing_Machine
 
 The zone of horticulture is so wide, thusly this field requires the advance technologies in the process of sowing, cropping, cutting& irrigation. So the disclosure of Agriculture is the primary enormous advance towards acculturated life. Advancement in agricultural tools, is the fundamental pattern of rural change. This advancement in technology will not affect the nature of soil and increase the efficiency of getting crop. Nowadays the accessibility of work is a major problem faced by farmer. The proposed machine limits the working expense and furthermore decreases the ideal opportunity for burrowing seed sowing & irrigation operations by utilizing solar energy to operate the agribot. An adequate water supply is important for plant growth. When rainfall is not sufficient, the plants need additional water. Our undertaking encourages the ranchers to inundate the farmland in a proficiency route with computerized water system framework in view of soil dampness sensor. It depends on the edge esteem and the sensor esteems. This water system averts soil disintegration, spare water and can likewise supply manure to crops. The most essential procedure is it permits water preservation as water provided in a focused on way close to the root zone. Seed sowing, digging & irrigation robot will proceed onward different ground shapes and performs burrowing, sowing the seed and gives an good environment for proper growth.
 
+![](https://user-images.githubusercontent.com/46964727/52002143-2fd45280-24e7-11e9-98df-8a41e1042aab.jpg)
+
+(For more information follow the link below )
+
+https://acadpubl.eu/hub/2018-119-14/articles/2/140.pdf
+
+5.     AUTOMATIC CORN SEED SOWING PROCESS BY USING MOBILE ROBOT
+
+This project is focused on an agriculture seed sowing process using a mobile vehicle. The integral construction of the robot is made simple to use. Recently in agriculture, the required manpower is not available as well as the aging farmer and increasing world population are causing a threat to the future. Automation in agriculture would provide one of the feasible solutions. For that, we are going automate the corn seed sowing process. This process has a mobile robot controlled by a Smartphone. This project focuses on developing the mobile robot to minimize the working cost and increase the accuracy of seed planting. A 12v battery is used which gives supply to the overall system of the robot. An Arduino Microcontroller is used as a processor in the robot desired target and a Bluetooth interface is used to navigate the robot.
 
