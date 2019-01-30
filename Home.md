@@ -54,3 +54,15 @@ motors.
 •	Then the microcontroller activates the seed sowing mechanism and it sow the seed.The plough and sand cover operations are done as the machine moves forward.
 
 
+![](https://user-images.githubusercontent.com/46964727/52001777-429a5780-24e6-11e9-94fa-aca9bca80dad.jpg)
+
+(For more information follow the link below )
+https://gallery.autodesk.com/fusion360/projects/automatic-seed-sowing-machine 
+
+
+3.	Solar Operated Automatic Seed Sowing Machine
+
+The real power required for machine equipmentdepends on the resistance to the movement of it. Even now,in our country 98% of the contemporary machines use thepower by burning of fossil fuels to run IC engines or externalcombustion engines. This evident has led to widespread air,water and noise pollution and most
+importantly has led to arealistic energy crisis in the near future. Now the approach ofthis project is to develop the machine to minimize theworking cost and also to reduce the time for digging and seedsowing operation by utilizing solar energy to run the roboticmachine. In this machine solar panel is used to capture solarenergy and then it is converted into electrical energy whichin turn is used to charge 12V battery, which then gives thenecessary power to a shunt wound DC motor.
+
+
