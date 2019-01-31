@@ -93,3 +93,13 @@ This project is focused on an agriculture seed sowing process using a mobile veh
 (For more information follow the link below )
 
 https://ijartet.com/2170/v4s7mar2017srikrishnaece/conference
+
+Components:-
+1. Bearings
+2. Wheels 
+3. Mounts
+4. Screws
+5. Motor
+6. Chain
+7. Container 
+8. Shaft
