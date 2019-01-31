@@ -103,3 +103,19 @@ Components:-
 6. Chain
 7. Container 
 8. Shaft
+
+![](https://user-images.githubusercontent.com/46964727/52037650-a0b25380-2555-11e9-9622-6bf6ae3731ed.JPG)
+
+Components And Their Mechanism:-
+
+|Sl no.|Components used|Mechanism and working principle|
+|-----:|---------------|-------------------------------|
+|1.|Bearings|By the use of the Bearings we can reduce the Friction and we can manage the loads.|
+|2.|Wheels|It can be used to keep the bot moving from one place to other.|
+|3.|Mounts|It is used to some storage devices.|
+|4.|Screws|They help to hold the parts of the machine.|
+|5.|Motor|They will make the machine to move.|
+|6.|Chain|It is used to the motor and the wheel.|
+|7.|Container|They are used to store the seeds.|
+|8.|Shaft|It is used to  connect the rotating armature conductors to the stationary external circuit through brushes.|
+
