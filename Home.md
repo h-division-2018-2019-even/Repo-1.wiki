@@ -26,6 +26,9 @@ As we know Seed sowing is most important process in farming.So it should be effi
 
 ![](https://user-images.githubusercontent.com/46964727/52001411-598c7a00-24e5-11e9-8598-ea3a24e8fd72.jpg)
 
+
+                     Fig.1 
+
 In rainy season farmers feel it difficult to manage it properly alone. So we have tried to design a seed sowing machine which can help the farmers in a proper way. Through this we focused on digging the mud, pouring seeds and again covering it by mud.
 
 Existing solutions:-
@@ -37,62 +40,56 @@ The machines are as follows -
 
 1.	Automatic Seed Sowing Robot
 
-Sowing is the most important process in farming. It is a very tiring and time consuming process that requires a lot of human effort. Here we propose the design and fabrication of a fully automatic seed sowing robot that automates this task. The proposed robot uses four motors for running it in desired directions. We use a small bracket for pouring seeds. The robot consists of a funnel like arrangement in order to pour seeds into a lower container. There we use a shaft with gear like bucket teeth to pick up limited quantity of seeds and pour them on the ground in a steady manner in proper quantity. The front of the robot can be further fitted with a bent plate that drags on the soil to make a slot ahead of the machine before seeds are poured in it. The back portion of the robot can be fitted with a tail like bent rod that is again used to pour soil on seeds sowed thus covering them with soil. Thus the system completely automated the seed sowing process using a smartly designed mechanical robotic system.
+Sowing is the most important process in farming. It is a very tiring and time consuming process that requires a lot of human effort. Here we propose the design and fabrication of a fully automatic seed sowing robot that automates this task. The proposed robot uses four motors for running it in desired directions. We use a small bracket for pouring seeds. The robot consists of a funnel like arrangement in order to pour seeds into a lower container. There we use a shaft with gear like bucket teeth to pick up limited quantity of seeds and pour them on the ground in a steady manner in proper quantity. The front of the robot can be further fitted with a bent plate that drags on the soil to make a slot ahead of the machine before seeds are poured in it. The back portion of the robot can be fitted with a tail like bent rod that is again used to pour soil on seeds sowed thus covering them with soil. Thus the system completely automated the seed sowing process using a smartly designed mechanical robotic system.(2)
 
 ![](https://user-images.githubusercontent.com/46964727/52001617-dd466680-24e5-11e9-98a4-60464b45e6e6.jpg)
 
-(For more information follow the link below )
+                                       (Fig 2)
 
-https://nevonprojects.com/automatic-seed-sowing-robot/
 
  2.	AUTOMATIC SEED SOWING MACHINE
 
 •	Automated seed sowing machine contains micro controller, sensors, motor driving circuit, sowing mechanism and 
-motors.
+         motors.
 •	In our project ,we use the IR sensor module to count the number of rotations of the wheel.
 •	From this count of rotation we can cover a specific distance and it will send the signal to the microcontroller.
-•	Then the microcontroller activates the seed sowing mechanism and it sow the seed.The plough and sand cover operations are done as the machine moves forward.
+•	Then the microcontroller activates the seed sowing mechanism and it sow the seed.The plough and sand cover operations are done as the machine moves forward.(3)
 
 
 ![](https://user-images.githubusercontent.com/46964727/52001777-429a5780-24e6-11e9-94fa-aca9bca80dad.jpg)
 
-(For more information follow the link below )
+(Fig. 3)
 
-https://gallery.autodesk.com/fusion360/projects/automatic-seed-sowing-machine 
 
 
 3.	Solar Operated Automatic Seed Sowing Machine
 
-The real power required for machine equipment depends on the resistance to the movement of it. Even now,in our country 98% of the contemporary machines use the power by burning of fossil fuels to run IC engines or externalcombustion engines. This evident has led to widespread air,water and noise pollution and most
-importantly has led to area listic energy crisis in the near future. Now the approach of this project is to develop the machine to minimize the working cost and also to reduce the time for digging and seed sowing operation by utilizing solar energy to run the robotic machine. In this machine solar panel is used to capture solar energy and then it is converted into electrical energy which in turn is used to charge 12V battery, which then gives the necessary power to a shunt wound DC motor.
+The real power required for machine equipment depends on the resistance to the movement of it. Even now,in our country 98% of the contemporary machines use the power by burning of fossil fuels to run IC engines or external combustion engines. This evident has led to widespread air,water and noise pollution and most importantly has led to area listic energy crisis in the near future. Now the approach of this project is to develop the machine to minimize the working cost and also to reduce the time for digging and seed sowing operation by utilizing solar energy to run the robotic machine. In this machine solar panel is used to capture solar energy and then it is converted into electrical energy which in turn is used to charge 12V battery, which then gives the necessary power to a shunt wound DC motor.(4)
 
 ![](https://user-images.githubusercontent.com/46964727/52001918-9a38c300-24e6-11e9-92b2-b5b8db595478.jpg)
 
-(For more information follow the link below )
+(Fig. 4 )
 
 
-https://www.academia.edu/31732167/Solar_Operated_Automatic_Seed_Sowing_Machine
 
-4.	AUTOMATIC SEED SOWING & IRRIGATION AGRIBOT USING ARDUINO
+4.	**AUTOMATIC SEED SOWING & IRRIGATION AGRIBOT USING ARDUINO**
 
 
-The zone of horticulture is so wide, thusly this field requires the advance technologies in the process of sowing, cropping, cutting& irrigation. So the disclosure of Agriculture is the primary enormous advance towards acculturated life. Advancement in agricultural tools, is the fundamental pattern of rural change. This advancement in technology will not affect the nature of soil and increase the efficiency of getting crop. Nowadays the accessibility of work is a major problem faced by farmer. The proposed machine limits the working expense and furthermore decreases the ideal opportunity for burrowing seed sowing & irrigation operations by utilizing solar energy to operate the agribot. An adequate water supply is important for plant growth. When rainfall is not sufficient, the plants need additional water. Our undertaking encourages the ranchers to inundate the farmland in a proficiency route with computerized water system framework in view of soil dampness sensor. It depends on the edge esteem and the sensor esteems. This water system averts soil disintegration, spare water and can likewise supply manure to crops. The most essential procedure is it permits water preservation as water provided in a focused on way close to the root zone. Seed sowing, digging & irrigation robot will proceed onward different ground shapes and performs burrowing, sowing the seed and gives an good environment for proper growth.
+The zone of horticulture is so wide, thusly this field requires the advance technologies in the process of sowing, cropping, cutting& irrigation. So the disclosure of Agriculture is the primary enormous advance towards acculturated life. Advancement in agricultural tools, is the fundamental pattern of rural change. This advancement in technology will not affect the nature of soil and increase the efficiency of getting crop. Nowadays the accessibility of work is a major problem faced by farmer. The proposed machine limits the working expense and furthermore decreases the ideal opportunity for burrowing seed sowing & irrigation operations by utilizing solar energy to operate the agribot. An adequate water supply is important for plant growth. When rainfall is not sufficient, the plants need additional water. Our undertaking encourages the ranchers to inundate the farmland in a proficiency route with computerized water system framework in view of soil dampness sensor. It depends on the edge esteem and the sensor esteems. This water system averts soil disintegration, spare water and can likewise supply manure to crops. The most essential procedure is it permits water preservation as water provided in a focused on way close to the root zone. Seed sowing, digging & irrigation robot will proceed onward different ground shapes and performs burrowing, sowing the seed and gives an good environment for proper growth.(5)
 
 ![](https://user-images.githubusercontent.com/46964727/52002143-2fd45280-24e7-11e9-98df-8a41e1042aab.jpg)
 
-(For more information follow the link below )
+(Fig. 5 )
 
-https://acadpubl.eu/hub/2018-119-14/articles/2/140.pdf
 
-5.     AUTOMATIC CORN SEED SOWING PROCESS BY USING MOBILE ROBOT
+5.     ### ## # __**AUTOMATIC SEED SOWING ROBOT USING MOBILE**
 
-This project is focused on an agriculture seed sowing process using a mobile vehicle. The integral construction of the robot is made simple to use. Recently in agriculture, the required manpower is not available as well as the aging farmer and increasing world population are causing a threat to the future. Automation in agriculture would provide one of the feasible solutions. For that, we are going automate the corn seed sowing process. This process has a mobile robot controlled by a Smartphone. This project focuses on developing the mobile robot to minimize the working cost and increase the accuracy of seed planting. A 12v battery is used which gives supply to the overall system of the robot. An Arduino Microcontroller is used as a processor in the robot desired target and a Bluetooth interface is used to navigate the robot.
+This project is focused on an agriculture seed sowing process using a mobile vehicle. The integral construction of the robot is made simple to use. Recently in agriculture, the required manpower is not available as well as the aging farmer and increasing world population are causing a threat to the future. Automation in agriculture would provide one of the feasible solutions. For that, we are going automate the corn seed sowing process. This process has a mobile robot controlled by a Smartphone. This project focuses on developing the mobile robot to minimize the working cost and increase the accuracy of seed planting. A 12v battery is used which gives supply to the overall system of the robot. An Arduino Microcontroller is used as a processor in the robot desired target and a Bluetooth interface is used to navigate the robot.(6)
 
 ![](https://user-images.githubusercontent.com/46964727/52002710-ad4c9280-24e8-11e9-920e-a11e78a681eb.jpg)
 
-(For more information follow the link below )
+(Fig. 6)
 
-https://ijartet.com/2170/v4s7mar2017srikrishnaece/conference
 
 Components:-
 1. Bearings
@@ -119,3 +116,14 @@ Components And Their Mechanism:-
 |7.|Container|They are used to store the seeds.|
 |8.|Shaft|It is used to  connect the rotating armature conductors to the stationary external circuit through brushes.|
 
+References:
+
+https://nevonprojects.com/automatic-seed-sowing-robot/(2)
+
+https://gallery.autodesk.com/fusion360/projects/automatic-seed-sowing-machine (3)
+
+https://www.academia.edu/31732167/Solar_Operated_Automatic_Seed_Sowing_Machine(4)
+
+https://acadpubl.eu/hub/2018-119-14/articles/2/140.pdf(5)
+
+https://ijartet.com/2170/v4s7mar2017srikrishnaece/conference(6)
