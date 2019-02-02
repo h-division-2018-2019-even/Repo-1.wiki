@@ -92,38 +92,25 @@ Fig. 6
 |2.|Automatic Seed Sowing Robot|https://www.youtube.com/watch?v=zje7rHNDD7c|
 |3.|Mobile Operated Agricultural robot With Ploughing, Seed Sowing And Pesticides Sprinkler|https://www.youtube.com/watch?v=PPk6FeXI7aw|
 |4.|Automatic solar operated seed sowing machine|https://www.youtube.com/watch?v=IuBFcKwBQbI|
-|5.|
+|5.|Corn Seed Planter Robot|https://www.youtube.com/watch?v=QooHpnYLj1w|
+|6.|SEED PLANTING ROBOT RNTC|https://www.youtube.com/watch?v=g3D14xkSmzc|
+|7.|Automated Seed Sowing Machine|https://www.youtube.com/watch?v=S0BFd1jPQEc|
+|8.|SEED SOWING MACHINE BY MECHANICAL ENGINEERS OF CUTM|https://www.youtube.com/watch?v=erur8oimAJg|
+|9.|Seed sowing bot - demo|https://www.youtube.com/watch?v=FO6eeObxwSs|
+|10.|Automatic Seed Sowing Robot-Mechanical Projects|https://www.youtube.com/watch?v=WrZan4B8KQQ|
+|11.|Automatic Seed Sowing Robot Plantation|https://www.youtube.com/watch?v=oY4ZlRRajBE|
+|12.|Seed Sowing Machine design and implementation of multi seed sowing machine|https://www.youtube.com/watch?v=aNhiE7VGFKs|
+|13.|Seed sowing and water pumping robot|https://www.youtube.com/watch?v=o3LbLfz1I7g|
+|14.|Robot Farming in your Backyard - The Amazing FARMBOT|https://www.youtube.com/watch?v=zXplJ3Cb2pQ|
+|15.|automatic Seed sowing machine | https://www.youtube.com/watch?v=RFJJ32gDV_Y|
+|16.|AISAR: An Intelligent Swarm Automated Agricultural Robot|https://www.youtube.com/watch?v=5Q0s_gQXdRs|
 
+# Components & their working principle:-
 
+|Sl.No|Components Used           | Working Principle| Links|
+|----:|---------------|----------|------------------|------|
+|     |Electrical|Mechanical|                       |      |
 
-
-
-Components:-
-1. Bearings
-2. Wheels 
-3. Mounts
-4. Screws
-5. Motor
-6. Chain
-7. Container 
-8. Shaft
-
-![](https://user-images.githubusercontent.com/46964727/52037650-a0b25380-2555-11e9-9622-6bf6ae3731ed.JPG)
-
-Components And Their Mechanism:-
-
-|Sl no.|Components used|Mechanism and working principle|
-|-----:|---------------|-------------------------------|
-|1.|Bearings|By the use of the Bearings we can reduce the Friction and we can manage the loads.|
-|2.|Wheels|It can be used to keep the bot moving from one place to other.|
-|3.|Mounts|It is used to some storage devices.|
-|4.|Screws|They help to hold the parts of the machine.|
-|5.|Motor|They will make the machine to move.|
-|6.|Chain|It is used to the motor and the wheel.|
-|7.|Container|They are used to store the seeds.|
-|8.|Shaft|It is used to  connect the rotating armature conductors to the stationary external circuit through brushes.|
-
-References:
 
 https://nevonprojects.com/automatic-seed-sowing-robot/(2)
 
