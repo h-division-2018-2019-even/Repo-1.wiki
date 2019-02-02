@@ -107,10 +107,14 @@ Fig. 6
 
 # Components & their working principle:-
 
-|Sl.No|Components Used           | Working Principle| Links|
-|----:|---------------|----------|------------------|------|
-|     |Electrical|Mechanical|                       |      |
-
+|Sl.No|Components Used|Electrical/Mechanical component|Working Principle| Links|
+|----:|---------------|-------------------------------|-----------------|------|
+|1.|Arduino Nano| Electrical Component|The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button.|https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/| 
+|2.|Optical Compass Sensor| Electrical Component|They are used to detect changes and disturbances in a magnetic field like flux, strength and direction.|https://sciencing.com/magnetic-sensor-work-5021878.html|
+|3.|Ultrasonic Sensor| Electrical Component| It emit short, high-frequency sound pulses at regular intervals.| https://www.microsonic.de/en/support/ultrasonic-technology/principle.htm|
+|4.|Servo Motor|Electrical Component|Image result for working principle of servo motorwww.electronicshub.org
+Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN.|https://circuitdigest.com/article/servo-motor-basics|
+|5.|
 
 https://nevonprojects.com/automatic-seed-sowing-robot/(2)
 
