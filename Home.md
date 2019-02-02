@@ -42,7 +42,7 @@ The existing solutions are as follows -
 Sowing is the most important process in farming. It is a very tiring and time consuming process that requires a lot of human effort. Here we propose the design and fabrication of a fully automatic seed sowing robot that automates this task. The proposed robot uses four motors for running it in desired directions. We use a small bracket for pouring seeds. The robot consists of a funnel like arrangement in order to pour seeds into a lower container. There we use a shaft with gear like bucket teeth to pick up limited quantity of seeds and pour them on the ground in a steady manner in proper quantity. The front of the robot can be further fitted with a bent plate that drags on the soil to make a slot ahead of the machine before seeds are poured in it. The back portion of the robot can be fitted with a tail like bent rod that is again used to pour soil on seeds sowed thus covering them with soil. Thus the system completely automated the seed sowing process using a smartly designed mechanical robotic system.(2)
 
 ![](https://user-images.githubusercontent.com/46964727/52001617-dd466680-24e5-11e9-98a4-60464b45e6e6.jpg)
-   Fig.2
+                                 Fig.2
 
                  
  # 2.	AUTOMATIC SEED SOWING MACHINE
@@ -85,7 +85,18 @@ This project is focused on an agriculture seed sowing process using a mobile veh
 
 Fig. 6
 
-DIY PROJECTS 
+# DIY PROJECTS 
+|Sl.No| Projects| Links|
+|----:|---------|------|
+|1.|Automatic Seed Sowing Robot Project|https://www.youtube.com/watch?v=rI8dLB3Z3bc|
+|2.|Automatic Seed Sowing Robot|https://www.youtube.com/watch?v=zje7rHNDD7c|
+|3.|Mobile Operated Agricultural robot With Ploughing, Seed Sowing And Pesticides Sprinkler|https://www.youtube.com/watch?v=PPk6FeXI7aw|
+|4.|Automatic solar operated seed sowing machine|https://www.youtube.com/watch?v=IuBFcKwBQbI|
+|5.|
+
+
+
+
 
 Components:-
 1. Bearings
