@@ -85,6 +85,7 @@ This project is focused on an agriculture seed sowing process using a mobile veh
 
 Fig. 6
 
+DIY PROJECTS 
 
 Components:-
 1. Bearings
