@@ -48,11 +48,8 @@ Limitation: It can not sprinkle the water after sowing of the seeds. (1)
                  
  # 2.	AUTOMATIC SEED SOWING MACHINE
 
-•	Automated seed sowing machine contains micro controller, sensors, motor driving circuit, sowing mechanism and 
-         motors.
-•	In our project ,we use the IR sensor module to count the number of rotations of the wheel.
-•	From this count of rotation we can cover a specific distance and it will send the signal to the microcontroller.
-•	Then the microcontroller activates the seed sowing mechanism and it sow the seed.The plough and sand cover operations are done as the machine moves forward.(2)
+Automated seed sowing machine contains micro controller, sensors, motor driving circuit, sowing mechanism and 
+motors. In our project ,we use the IR sensor module to count the number of rotations of wheel.From this count of rotation we can cover a specific distance and it will send the signal to the microcontroller.Then the microcontroller activates the seed sowing mechanism and it sow the seed.The plough and sand cover operations are done as the machine moves forward.(2)
 
 
 ![](https://user-images.githubusercontent.com/46964727/52001777-429a5780-24e6-11e9-94fa-aca9bca80dad.jpg)
