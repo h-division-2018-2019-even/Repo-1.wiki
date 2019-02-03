@@ -50,9 +50,30 @@ Rank the objectives in order of decreasing value of importance and the list is
 1. Efficient
 2. Rugged
 3. Durable
-4.use easily available source
+4. use easily available source
 
 problem definition 1.1
+
+Design a seed sowing machine which should be rugged, Efficient, Durable. It should be able work on easily available power resources like solar energy. 
+
+1.3 Identify the constraints
+
+1.Cost of the machine should not exceed Rs.4000/-
+2.Size of machine should around 40*50.
+3.Weight of the machine should be within 4 kg.
+
+Design a seed sowing machine which should be rugged, Efficient, Durable. It should be able work on easily available power resources like solar energy.Cost of the machine should not exceed Rs.4000/-, Size of machine should around 40*50 and Weight of the machine should be within 4 kg.
+
+# 1.4 Establish Functions
+
+1. The bot should carry seeds with it.
+2. It should dig the ground for sowing.
+3. It should pour seeds one by one.
+4. It should cover the seeds with soil after sowing.
+5. It should notify the user once the seeds are exhausted.
+
+## Problem 
+ 
  
 
 
