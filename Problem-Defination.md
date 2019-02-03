@@ -36,7 +36,7 @@ step 1:Prepare a list of design objectives
 1.2 Prioritize the identified design objectives
 
 |Objectives|Time saving|Durable|Reliable|User friendly|Efficient|use easily available source|rugged|score|
-|----------|------1-----|--2-----|----4----|----5---------|----6-----|-------7--------------------|----
+|----------|-----------|-------|--------|-------------|---------|---------------------------|------|-----|
 |Time saving|***|1|0|1|1|1|1|0|5|
 |Durable|1|***|1|1|1|1|1|6|
 |Reliable|1|0|***|1|1|1|1|5|
@@ -45,5 +45,14 @@ step 1:Prepare a list of design objectives
 |use easily available source|
 |rugged|
 
-R
+Rank the objectives in order of decreasing value of importance and the list is
+
+1. Efficient
+2. Rugged
+3. Durable
+4.use easily available source
+
+problem definition 1.1
+ 
+
 
