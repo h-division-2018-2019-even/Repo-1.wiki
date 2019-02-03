@@ -20,7 +20,8 @@ Designers:
 |12.|What should be the speed of the machine?|
 
 # 1.1 Identify client's objectives
+
 step 1:Prepare a list of design objectives
 |Sl.No.|Objectives|
 |----|--------------|
-|1| Time saving |
+|1.| Time saving |
