@@ -119,7 +119,19 @@ Fig. 6
 |8.|Battery|Electrical Component|A battery works on the oxidation and reduction reaction of an electrolyte with metals.|https://www.electrical4u.com/battery-working-principle-of-batteries/|
 |9.|Solar Panel|Electrical Component|They work on the principle of the photovoltaic effect.|https://www.electricaleasy.com/2015/12/solar-power-system-how-does-it-work.html|
 
-COST TABLE :-
+Hints and Ideas that can be helpful for making seed sowing bot:
+
+|SL.NO|Observation|Conclusion|
+|----:|-----------|----------|
+|1.|Tractors operated in fields have heavy base|Heavy base is required for our bot to make it stable|
+|2.|Electronic Robots operated both on dc/ac have voltage regulators|Voltage regulators are needed in our bot to so that the bot can be operated by a fixed output voltage|
+|3.|Tractors operated in fields have ridges on their wheels|Ridged wheels are required for smooth operation of the bot in farms|
+|4.|IR(Infrared) sensors present in electronic toy cars are used to detect obstacles in its path|Our bot need IR sensors to detect obstacles in it path to avoid damage to it|
+|5.|Tractors have strong claw-like structure|Bot should have strong claw-like structure for low level earth moving operation|
+
+
+
+COST TABLE:-
 
 |SL.NO|Equipment list |Source link|Cost|
 |----:|---------------|-----------|----|
