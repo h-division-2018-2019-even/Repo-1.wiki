@@ -132,6 +132,8 @@ COST TABLE :-
 |7.|Wifi Module|Amazon|340|
 |8.|Battery|Machine Shop|50|
 |9.|Solar Panel|Amazon|950|
+|   |TOTAL|	|4604|
+
 
 **References:-**
 
