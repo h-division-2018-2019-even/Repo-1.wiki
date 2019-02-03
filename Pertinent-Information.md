@@ -16,11 +16,11 @@ Members:-
 
 4.Akshay S
 
-# Need Statement:-
+# * Need Statement:-
 
 University of Agricultural Science has given a project to KLETech University for a seed sowing machine which can be controlled remotely. 
 
-# Introduction :-
+# * Introduction :-
 
 As we know Seed sowing is most important process in farming.So it should be efficient & perfect . It is very tiring & time consuming process that needs lots of human efforts.
 
@@ -30,7 +30,7 @@ As we know Seed sowing is most important process in farming.So it should be effi
            
 In rainy season farmers feel it difficult to manage it properly alone. So we have tried to design a seed sowing machine which can help the farmers in a proper way. Through this we focused on digging the mud, pouring seeds and again covering it by mud.
 
-# Existing solutions:-
+# * Existing solutions:-
 
 There are many existing solutions . On the same idea there are many companies working on it and have engineered the machine which solve this problem .
 
@@ -85,7 +85,7 @@ This project is focused on an agriculture seed sowing process using a mobile veh
 
 Fig. 6
 
-# DIY PROJECTS 
+# * DIY PROJECTS 
 |Sl.No| Projects| Links|
 |----:|---------|------|
 |1.|Automatic Seed Sowing Robot Project|https://www.youtube.com/watch?v=rI8dLB3Z3bc|
@@ -105,7 +105,7 @@ Fig. 6
 |15.|automatic Seed sowing machine | https://www.youtube.com/watch?v=RFJJ32gDV_Y|
 |16.|AISAR: An Intelligent Swarm Automated Agricultural Robot|https://www.youtube.com/watch?v=5Q0s_gQXdRs|
 
-# Components & their working principle:-
+# * Components & their working principle:-
 
 |Sl.No|Components Used|Electrical/Mechanical component|Working Principle| Links|
 |----:|---------------|-------------------------------|-----------------|------|
@@ -119,7 +119,7 @@ Fig. 6
 |8.|Battery|Electrical Component|A battery works on the oxidation and reduction reaction of an electrolyte with metals.|https://www.electrical4u.com/battery-working-principle-of-batteries/|
 |9.|Solar Panel|Electrical Component|They work on the principle of the photovoltaic effect.|https://www.electricaleasy.com/2015/12/solar-power-system-how-does-it-work.html|
 
-# Hints and Ideas that can be helpful for making seed sowing bot:
+# * Hints and Ideas that can be helpful for making seed sowing bot:
 
 |SL.NO|Observation|Conclusion|
 |----:|-----------|----------|
@@ -131,7 +131,7 @@ Fig. 6
 
 
 
-# COST TABLE:-
+# * COST TABLE:-
 
 |SL.NO|Equipment list |Source link|Cost|
 |----:|---------------|-----------|----|
@@ -147,7 +147,7 @@ Fig. 6
 |   |TOTAL|	|4604|
 
 
-# References:-
+# * References:-
 
 https://nevonprojects.com/automatic-seed-sowing-robot/(2)
 
