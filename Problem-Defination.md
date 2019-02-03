@@ -25,7 +25,7 @@ step 1:Prepare a list of design objectives
 
 |Sl.No.|Objectives|
 |------|----------|
-|1.| Time saving |
+|1.| High speed of seed sowing|
 |2.|sowing accuracy|
 |3.| Multi seed sowing|
 |4.| Reliable|
