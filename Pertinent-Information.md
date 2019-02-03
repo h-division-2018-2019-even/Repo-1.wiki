@@ -149,7 +149,7 @@ Fig. 6
 
 # * References:-
 
-https://nevonprojects.com/automatic-seed-sowing-robot/(2)
+https://nevonprojects.com/automatic-seed-sowing-robot/amp/(2)
 
 https://gallery.autodesk.com/fusion360/projects/automatic-seed-sowing-machine (3)
 
