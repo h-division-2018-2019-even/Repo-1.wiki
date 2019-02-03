@@ -108,7 +108,7 @@ Fig. 6
 |Sl.No|Components Used|Electrical/Mechanical component|Working Principle| Links|Image|
 |----:|---------------|-------------------------------|-----------------|------|-----|
 |1.|Arduino Mega| Electrical Component|The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button.|https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/|
-|2.|Optical Compass Sensor| Electrical Component|They are used to detect changes and disturbances in a magnetic field like flux, strength and direction.||![image](https://user-images.githubusercontent.com/46991503/52180799-b7d09a00-2810-11e9-9f0b-c9bc81f313e8.png)|
+|2.|Optical Compass Sensor| Electrical Component|They are used to detect changes and disturbances in a magnetic field like flux, strength and direction.|
 |3.|Ultrasonic Sensor| Electrical Component| It emit short, high-frequency sound pulses at regular intervals.| https://www.microsonic.de/en/support/ultrasonic-technology/principle.htm|
 |4.|Servo Motor|Electrical Component|Servo motor works on PWM (Pulse width modulation) principle, means its angle of rotation is controlled by the duration of applied pulse to its Control PIN.|https://circuitdigest.com/article/servo-motor-basics|
 |5.|Motor Driver Circuit|Electrical Component|This driver controls the DC motors.|https://www.elprocus.com/h-bridge-motor-control-circuit-using-l293d-ic/|
