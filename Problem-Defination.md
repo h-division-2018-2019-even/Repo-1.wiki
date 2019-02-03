@@ -6,18 +6,18 @@ Designers:
 
 |Sl.No| Questions such as| Answer |O|F|C|
 |-----|------------------|--------|-|-|-|
-|1.|What should be the size of the machine?|50*40|
+|1.|What should be the size of the machine?|50*40|||*|
 |2.|What is the total cost of the machine?|Rs.4000|||*|
 |3.|What materials are used ?| Arduino Mega, Servo Motor, Battery, DC Motor|*|||
 |4.|Should the machine be automated or manual?| Automated|*|||
 |5.|At Once, what is the quantity of the seeds you want to load on it?|500g|||*| 
 |6.|On which type of soil you made to work it?|Black Soil|
-|7.|Who is going to operate it ?| Farmer 
+|7.|Who is going to operate it ?| Farmer||*|| 
 |8.|What is the energy source of the machine?| battery|*|||
-|9.|For one minute how much distance it should cover?|1 m|
-|10.|What should be the weight of the machine?|4 kg|
-|11.|What all additional features do you want to add in the machine?|
-|12.|What should be the speed of the machine?|
+|9.|For one minute how much distance it should cover?|1 m|*|||
+|10.|What should be the weight of the machine?|4 kg|||*|
+|11.|What all additional features do you want to add in the machine?||*||
+|12.|What should be the speed of the machine?||*||
 
 # 1.1 Identify client's objectives
 
@@ -31,5 +31,19 @@ step 1:Prepare a list of design objectives
 |4.| Reliable|
 |5.|User friendly|
 |6.|Efficient|
-|7.|Time saving|
-|8.|use easily available source|
+|7.|use easily available source|
+
+1.2 Prioritize the identified design objectives
+
+|Objectives|Time saving|Durable|Reliable|User friendly|Efficient|use easily available source|rugged|score|
+|----------|------1-----|--2-----|----4----|----5---------|----6-----|-------7--------------------|----
+|Time saving|***|1|0|1|1|1|1|0|5|
+|Durable|1|***|1|1|1|1|1|6|
+|Reliable|1|0|***|1|1|1|1|5|
+|User friendly|1|1|0|***|0|1|1|4|
+|Efficient|1|1|1|1|***|1|1|6|
+|use easily available source|
+|rugged|
+
+R
+
