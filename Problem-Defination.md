@@ -26,8 +26,8 @@ step 1:Prepare a list of design objectives
 |Sl.No.|Objectives|
 |------|----------|
 |1.| Time saving |
-|2.| Durable |
-|3.| Reusable|
+|2.|sowing accuracy|
+|3.| Multi seed sowing|
 |4.| Reliable|
 |5.|User friendly|
 |6.|Efficient|
@@ -73,7 +73,7 @@ Design a seed sowing machine which should be rugged, Efficient, Durable. It shou
 5. It should notify the user once the seeds are exhausted.
 
 ## Problem 
- 
+design a seed sowing Bot that is fart paced and user friendly in nature.The Bot should costs within Rs.4000/- it should be able to work at least for one hour on single charge while carrying 100 g of seeds.The bor is suposed to carry the seeds with it and dig the ground for sowing. The seeds should be dispensed one by one and cover them with soil after sowing. After all the seeds are exhausted it should notify completion of the user.    
  
 
 
