@@ -119,7 +119,7 @@ Fig. 6
 |8.|Battery|Electrical Component|A battery works on the oxidation and reduction reaction of an electrolyte with metals.|https://www.electrical4u.com/battery-working-principle-of-batteries/|
 |9.|Solar Panel|Electrical Component|They work on the principle of the photovoltaic effect.|https://www.electricaleasy.com/2015/12/solar-power-system-how-does-it-work.html|
 
-Hints and Ideas that can be helpful for making seed sowing bot:
+# Hints and Ideas that can be helpful for making seed sowing bot:
 
 |SL.NO|Observation|Conclusion|
 |----:|-----------|----------|
@@ -131,7 +131,7 @@ Hints and Ideas that can be helpful for making seed sowing bot:
 
 
 
-COST TABLE:-
+# COST TABLE:-
 
 |SL.NO|Equipment list |Source link|Cost|
 |----:|---------------|-----------|----|
@@ -147,7 +147,7 @@ COST TABLE:-
 |   |TOTAL|	|4604|
 
 
-**References:-**
+# References:-
 
 https://nevonprojects.com/automatic-seed-sowing-robot/(2)
 
