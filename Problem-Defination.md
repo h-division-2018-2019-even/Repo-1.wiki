@@ -62,15 +62,19 @@ Rank the objectives in order of decreasing value of importance and the list is:
 
 Problem definition 1.1
 
-Design a seed sowing machine which should be rugged, Efficient, Durable. It should be able work on easily available power resources like solar energy. 
+Design a seed sowing bot which sows the seeds at specific distance and is able to sow the seeds accurately.It should use easily available source and multi seed sowing.
 
 1.3 Identify the constraints
 
 1.Cost of the machine should not exceed Rs.4000/-
-2.Size of machine should around 40*50.
+
+2.Size of machine should around 40*50 sq cm.
+
 3.Weight of the machine should be within 4 kg.
 
-Design a seed sowing machine which should be rugged, Efficient, Durable. It should be able work on easily available power resources like solar energy.Cost of the machine should not exceed Rs.4000/-, Size of machine should around 40*50 and Weight of the machine should be within 4 kg.
+4.It should be able to carry atleast of 300 g of seeds at a time.
+
+Design a seed sowing bot which sows the seeds at specific distance and is able to sow the seeds accurately.It should use easily available source and multi seed sowing.Cost of the machine should not exceed Rs.4000/-, Size of machine should around 40*50 sq cm and Weight of the machine should be within 4 kg, It should be able to carry atleast of 1 kg of seeds at a time.
 
 # 1.4 Establish Functions
 
@@ -81,7 +85,7 @@ Design a seed sowing machine which should be rugged, Efficient, Durable. It shou
 5. It should notify the user once the seeds are exhausted.
 
 ## Problem 
-design a seed sowing Bot that is fart paced and user friendly in nature.The Bot should costs within Rs.4000/- it should be able to work at least for one hour on single charge while carrying 100 g of seeds.The bor is suposed to carry the seeds with it and dig the ground for sowing. The seeds should be dispensed one by one and cover them with soil after sowing. After all the seeds are exhausted it should notify completion of the user.    
+Design a seed sowing Bot that is fart paced and user friendly in nature.The Bot should costs within Rs.4000/- it should be able to work at least for one hour on single charge while carrying 300 g of seeds.The bot is supposed to carry the seeds with it and dig the ground for sowing. The seeds should be dispensed one by one and cover them with soil after sowing. After all the seeds are exhausted it should notify completion of the user.    
  
 
 
