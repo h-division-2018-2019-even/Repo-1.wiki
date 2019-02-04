@@ -46,11 +46,11 @@ Step 1:Prepare a list of design objectives
 
 |Objectives|Rugged|Sowing accuracy|Multi seed sowing|Sowing the seeds at specific distance|Use easily available source|Score|
 |----------|------|---------------|-----------------|-------------------------------------|---------------------------------|-----|
-|Rugged|***|0|0|1|1|1|3|
-|Sowing accuracy|1|***|1|1|1|1|5|
-|Multi seed sowing|1|0|***|0|0|0|1|
-|Sowing the seeds at specific distance|1|1|1|0|1|***|4|
-|Use easily available source|1|1|0|1|1|***|4|
+|Rugged|***|0|0|1|1|2|
+|Sowing accuracy|1|***|1|1|1|4|
+|Multi seed sowing|1|0|***|0|0|1|
+|Sowing the seeds at specific distance|1|1|1|***|0|3|
+|Use easily available source|1|1|0|1|***|3|
 
 Rank the objectives in order of decreasing value of importance and the list is:
 
