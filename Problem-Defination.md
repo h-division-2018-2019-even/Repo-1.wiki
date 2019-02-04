@@ -11,9 +11,10 @@ Designers:
 |Sl.No| Questions such as| This question helps the designer to|
 |-----|------------------|------------------------------------|
 |1.|What should the Machine perform ?|Client's Objective| 
-|2.|Should the machine be automated or manual?|
-|3.|Which Age Group persons are going to use it?|
-|4.|What all additional features do you want to add in the machine?|
+|2.|Where should the Machine used?| 
+|3.|Should the machine be automated or manual?|
+|4.|Which Age Group persons are going to use it?|
+|5.|What all additional features do you want to add in the machine?|
 |1.|What should be the weight of the machine?| 
 |2.|What is the total cost of the machine?| Constraints
 |3.|What should be the size of the machine?| 
@@ -23,20 +24,24 @@ Designers:
 
 |Observations from Lit.Survey | Requirements|
 |-----------------------------|-------------|
-|
+|User want to carry the machine|Weight should be within 4 kg |
+|Farmer and Gardener both want to use it| It should be able to sow the seeds both in garden and farm|
+|It should be affordable to all|Its cost should not exceed Rs.4000|
+|User want to water the soil after sowing| It should sprinkle the water after sowing|
+
 # 1.1 Identify client's objectives
 
-step 1:Prepare a list of design objectives
+Step 1:Prepare a list of design objectives
 
 |Sl.No.|Objectives|
 |------|----------|
-|1.| High speed of seed sowing|
-|2.|sowing accuracy|
-|3.| Multi seed sowing|
-|4.| Reliable|
+|1.|Affordable|
+|2.|Sowing accuracy|
+|3.|Multi seed sowing|
+|4.||
 |5.|User friendly|
-|6.|Efficient|
-|7.|use easily available source|
+|6.||
+|7.|Use easily available source|
 
 1.2 Prioritize the identified design objectives
 
