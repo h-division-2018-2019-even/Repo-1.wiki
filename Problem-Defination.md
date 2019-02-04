@@ -1,23 +1,24 @@
 Designers:
+1. Akhila J
+2. Aishwarya H
+3. Akash
+4. Akshay 
 
  1.Clients: Neha p
 
  2.Users: Customer(farmer)
 
-|Sl.No| Questions such as| Answer |O|F|C|
-|-----|------------------|--------|-|-|-|
-|1.|What should be the size of the machine?|50*40|||*|
-|2.|What is the total cost of the machine?|Rs.4000|||*|
-|3.|What materials are used ?| Arduino Mega, Servo Motor, Battery, DC Motor|*|||
-|4.|Should the machine be automated or manual?| Automated|*|||
-|5.|At Once, what is the quantity of the seeds you want to load on it?|500g|||*| 
-|6.|On which type of soil you made to work it?|Black Soil|
-|7.|Who is going to operate it ?| Farmer||*|| 
-|8.|What is the energy source of the machine?| battery|*|||
-|9.|For one minute how much distance it should cover?|1 m|*|||
-|10.|What should be the weight of the machine?|4 kg|||*|
-|11.|What all additional features do you want to add in the machine?||*||
-|12.|What should be the speed of the machine?||*||
+|Sl.No| Questions such as| This question helps the designer to|
+|-----|------------------|------------------------------------|
+|1.|What should be the size of the machine?|
+|2.|What is the total cost of the machine?|Rs.6000|
+|3.|Should the machine be automated or manual?|
+|4.|At Once, what is the quantity of the seeds you want to load on it?| 
+|5.|Who is going to operate it ?| 
+|6.|What is the energy source of the machine?| 
+|7.|For one minute how much distance it should cover?|
+|8.|What should be the weight of the machine?|
+|9.|What all additional features do you want to add in the machine?|
 
 # 1.1 Identify client's objectives
 
