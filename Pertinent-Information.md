@@ -105,8 +105,8 @@ Fig. 6
 
 # * Components & their working principle:-
 
-|Sl.No|Components Used|Electrical/Mechanical component|Working Principle| Links|Image|
-|----:|---------------|-------------------------------|-----------------|------|-----|
+|Sl.No|Components Used|Electrical/Mechanical component|Working Principle| Links|
+|----:|---------------|-------------------------------|-----------------|------|
 |1.|Arduino Mega| Electrical Component|The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button.|https://www.edgefx.in/arduino-uno-board-tutorial-and-its-applications/|
 |2.|Optical Compass Sensor| Electrical Component|They are used to detect changes and disturbances in a magnetic field like flux, strength and direction.|
 |3.|Ultrasonic Sensor| Electrical Component| It emit short, high-frequency sound pulses at regular intervals.| https://www.microsonic.de/en/support/ultrasonic-technology/principle.htm|
