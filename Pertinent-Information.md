@@ -115,7 +115,6 @@ Fig. 6
 |6.|Relay Circuit|Electrical Component|It works on the principle of an electromagnetic attraction.|https://www.elprocus.com/h-bridge-motor-control-circuit-using-l293d-ic/|
 |7.|Wifi Module|Electrical Component|WI-FI module is basically, a complete WI-FI solution, which have self-contained operating system and integrated TCP/IP protocol stack that can be easily connect to the microcontroller for gaining the access to any Wi-Fi network.|http://microcontrollerslab.com/esp8266-wifi-module-tutorial/|
 |8.|Battery|Electrical Component|A battery works on the oxidation and reduction reaction of an electrolyte with metals.|https://www.electrical4u.com/battery-working-principle-of-batteries/|
-|9.|Solar Panel|Electrical Component|They work on the principle of the photovoltaic effect.|https://www.electricaleasy.com/2015/12/solar-power-system-how-does-it-work.html|
 
 #  Hints and Ideas that can be helpful for making seed sowing bot:
 
@@ -141,7 +140,6 @@ Fig. 6
 |6.|Relay Circuit|Amazon|82|
 |7.|Wifi Module|Amazon|340|
 |8.|Battery|Machine Shop|50|
-|9.|Solar Panel|Amazon|950|
 |   |TOTAL|	|4604|
 
 
@@ -154,5 +152,7 @@ https://gallery.autodesk.com/fusion360/projects/automatic-seed-sowing-machine (3
 https://www.academia.edu/31732167/Solar_Operated_Automatic_Seed_Sowing_Machine(4)
 
 https://acadpubl.eu/hub/2018-119-14/articles/2/140.pdf(5)
+
+FIG1:- 
 
 https://ijartet.com/2170/v4s7mar2017srikrishnaece/conference(6)
