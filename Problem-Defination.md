@@ -44,23 +44,23 @@ Step 1:Prepare a list of design objectives
 
 1.2 Prioritize the identified design objectives
 
-|Objectives|Rugged|Sowing accuracy|Multi seed sowing|User friendly|Sowing the seeds at specific distance|Use easily available source|Score|
-|----------|------|---------------|-----------------|-------------|-------------------------------------|---------------------------------|-----|
+|Objectives|Rugged|Sowing accuracy|Multi seed sowing|Sowing the seeds at specific distance|Use easily available source|Score|
+|----------|------|---------------|-----------------|-------------------------------------|---------------------------------|-----|
 |Rugged|***|0|0|1|1|1|3|
 |Sowing accuracy|1|***|1|1|1|1|5|
 |Multi seed sowing|1|0|***|0|0|0|1|
-|User friendly|1|1|0|***|0|1|1|2|
-|Seeding the seeds at specific distance|1|1|1|0|1|***|4|
-|Use easily available source|1|1|0|1|1|***|
+|Sowing the seeds at specific distance|1|1|1|0|1|***|4|
+|Use easily available source|1|1|0|1|1|***|4|
 
-Rank the objectives in order of decreasing value of importance and the list is
+Rank the objectives in order of decreasing value of importance and the list is:
 
-1. Efficient
-2. Rugged
-3. Durable
-4. use easily available source
+1. Sowing Accuracy
+2. Sowing the seeds at specific distance 
+3. Use easily available source
+4. Rugged
+5. Multi seed sowing 
 
-problem definition 1.1
+Problem definition 1.1
 
 Design a seed sowing machine which should be rugged, Efficient, Durable. It should be able work on easily available power resources like solar energy. 
 
