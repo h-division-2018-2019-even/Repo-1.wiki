@@ -154,6 +154,8 @@ https://acadpubl.eu/hub/2018-119-14/articles/2/140.pdf (4)
 
 https://ijartet.com/2170/v4s7mar2017srikrishnaece/conference (5)
 
+Figure Links:-
+
 Fig 1:-(https://user-images.githubusercontent.com/46964727/52209949-86f17300-28ab-11e9-8686-0e28b97e237d.jpg)
 
 Fig 2:- (https://user-images.githubusercontent.com/46964727/52209831-206c5500-28ab-11e9-873f-37153533118b.jpg)
