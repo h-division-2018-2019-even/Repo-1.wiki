@@ -1,8 +1,8 @@
 Designers:
-1. Akhila J
-2. Aishwarya H
-3. Akash
-4. Akshay 
+1. Akash-822
+2. Aishwarya H-820
+3. Akhila J Devangamath- 855
+4. Akshay S-827
 
  1.Clients: Neha p
 
@@ -35,25 +35,24 @@ Step 1:Prepare a list of design objectives
 
 |Sl.No.|Objectives|
 |------|----------|
-|1.|Affordable|
+|1.|Rugged|
 |2.|Sowing accuracy|
 |3.|Multi seed sowing|
-|4.||
+|4.|seeding the seeds at specific distance|
 |5.|User friendly|
-|6.||
-|7.|Use easily available source|
+|6.|Use easily available source|
 
 1.2 Prioritize the identified design objectives
 
-|Objectives|Time saving|Durable|Reliable|User friendly|Efficient|use easily available source|rugged|score|
-|----------|-----------|-------|--------|-------------|---------|---------------------------|------|-----|
-|Time saving|***|1|0|1|1|1|1|0|5|
-|Durable|1|***|1|1|1|1|1|6|
-|Reliable|1|0|***|1|1|1|1|5|
-|User friendly|1|1|0|***|0|1|1|4|
-|Efficient|1|1|1|1|***|1|1|6|
-|use easily available source|
-|rugged|
+|Objectives|Rugged|Sowing accuracy|Multi seed sowing|User friendly|Sowing the seeds at specific distance|Use easily available source|Score|
+|----------|---1---|-2--------------|-3----------------|--4-----------|------5--------------------------------|----6-------
+----------------|------|
+|Rugged|***|0|0|1|1|1|3|
+|Sowing accuracy|1|***|1|1|1|1|5|
+|Multi seed sowing|1|0|***|0|0|0|1|
+|User friendly|1|1|0|***|0|1|1|2|
+|Seeding the seeds at specific distance|1|1|1|0|1|***|4|
+|Use easily available source|1|1|0|1|1|***|
 
 Rank the objectives in order of decreasing value of importance and the list is
 
