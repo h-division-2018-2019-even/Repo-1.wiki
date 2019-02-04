@@ -10,16 +10,15 @@ Designers:
 
 |Sl.No| Questions such as| This question helps the designer to|
 |-----|------------------|------------------------------------|
-|1.|What should be the size of the machine?|
-|2.|What is the total cost of the machine?|Rs.6000|
-|3.|Should the machine be automated or manual?|
+|1.|What all additional features do you want to add in the machine?|
+|2.|W|
+|3.|Which Age Group persons are going to use it?|
 |4.|At Once, what is the quantity of the seeds you want to load on it?| 
-|5.|Who is going to operate it ?| 
+|5.|Should the machine be automated or manual?| 
 |6.|What is the energy source of the machine?| 
 |7.|For one minute how much distance it should cover?|
 |8.|What should be the weight of the machine?|
-|9.|What all additional features do you want to add in the machine?|
-
+|9.|What should be the size of the machine?|What is the total cost of the machine?
 # 1.1 Identify client's objectives
 
 step 1:Prepare a list of design objectives
