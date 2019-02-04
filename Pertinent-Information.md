@@ -1,5 +1,4 @@
 
-
 # ENGINEERING EXPLORATION COURSE PROJECT 
 
 Team number-1
@@ -162,5 +161,10 @@ Fig 2:- (https://user-images.githubusercontent.com/46964727/52209831-206c5500-28
 Fig 3:- (https://user-images.githubusercontent.com/46964727/52210014-b2745d80-28ab-11e9-929f-66ab93ca1ad9.jpg)
 
 Fig 4:- (https://user-images.githubusercontent.com/46964727/52210073-ef405480-28ab-11e9-82c3-8aa004bf17fd.jpg)
+
+Fig 5:- (https://user-images.githubusercontent.com/46964727/52210136-1d259900-28ac-11e9-8c14-4b4c3e732363.jpg)
+
+Fig 6:- (https://user-images.githubusercontent.com/46964727/52210138-1e56c600-28ac-11e9-8715-57f1d84049f0.jpg)
+
 
 
