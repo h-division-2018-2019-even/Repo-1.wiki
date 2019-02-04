@@ -10,15 +10,16 @@ Designers:
 
 |Sl.No| Questions such as| This question helps the designer to|
 |-----|------------------|------------------------------------|
-|1.|What all additional features do you want to add in the machine?|
-|2.|W|
+|1.|What should the Machine perform ?|Client's Objective| 
+|2.|Should the machine be automated or manual?|
 |3.|Which Age Group persons are going to use it?|
-|4.|At Once, what is the quantity of the seeds you want to load on it?| 
-|5.|Should the machine be automated or manual?| 
-|6.|What is the energy source of the machine?| 
-|7.|For one minute how much distance it should cover?|
-|8.|What should be the weight of the machine?|
-|9.|What should be the size of the machine?|What is the total cost of the machine?
+|4.|What all additional features do you want to add in the machine?|
+|1.|What should be the weight of the machine?| 
+|2.|What is the total cost of the machine?| Constraints
+|3.|What should be the size of the machine?| 
+|1.|Whether it should carry seeds with it or not?|
+|2.|Should it cover the seed after sowing?|Functions
+|3.|At Once, what is the quantity of the seeds you want to load on it?|
 # 1.1 Identify client's objectives
 
 step 1:Prepare a list of design objectives
