@@ -35,7 +35,7 @@ Step 1:Prepare a list of design objectives
 
 |Sl.No.|Objectives|
 |------|----------|
-|1.|Rugged|
+|1.|Storage capacity|
 |2.|Sowing accuracy|
 |3.|Multi seed sowing|
 |4.|seeding the seeds at specific distance|
@@ -44,9 +44,9 @@ Step 1:Prepare a list of design objectives
 
 1.2 Prioritize the identified design objectives
 
-|Objectives|Rugged|Sowing accuracy|Multi seed sowing|Sowing the seeds at specific distance|Use easily available source|Score|
+|Objectives|Storage capacity|Sowing accuracy|Multi seed sowing|Sowing the seeds at specific distance|Use easily available source|Score|
 |----------|------|---------------|-----------------|-------------------------------------|---------------------------------|-----|
-|Rugged|***|0|0|1|1|2|
+|Storage capacity|***|0|0|1|1|2|
 |Sowing accuracy|1|***|1|1|1|4|
 |Multi seed sowing|1|0|***|0|0|1|
 |Sowing the seeds at specific distance|1|1|1|***|0|3|
@@ -57,7 +57,7 @@ Rank the objectives in order of decreasing value of importance and the list is:
 1. Sowing Accuracy
 2. Sowing the seeds at specific distance 
 3. Use easily available source
-4. Rugged
+4. Storage capacity
 5. Multi seed sowing 
 
 Problem definition 1.1
