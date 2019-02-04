@@ -156,4 +156,4 @@ https://acadpubl.eu/hub/2018-119-14/articles/2/140.pdf(5)
 https://ijartet.com/2170/v4s7mar2017srikrishnaece/conference(6)
 
 Fig 1:-
-Fig 2:- ![seed-sowing-robot](https://user-images.githubusercontent.com/46964727/52209831-206c5500-28ab-11e9-873f-37153533118b.jpg)
+Fig 2:- (https://user-images.githubusercontent.com/46964727/52209831-206c5500-28ab-11e9-873f-37153533118b.jpg)
