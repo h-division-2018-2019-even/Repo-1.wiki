@@ -159,6 +159,8 @@ Fig 1:-(https://user-images.githubusercontent.com/46964727/52209949-86f17300-28a
 
 Fig 2:- (https://user-images.githubusercontent.com/46964727/52209831-206c5500-28ab-11e9-873f-37153533118b.jpg)
 
-Fig 3:- https://user-images.githubusercontent.com/46964727/52210014-b2745d80-28ab-11e9-929f-66ab93ca1ad9.jpg)
+Fig 3:- (https://user-images.githubusercontent.com/46964727/52210014-b2745d80-28ab-11e9-929f-66ab93ca1ad9.jpg)
+
+Fig 4:- (https://user-images.githubusercontent.com/46964727/52210073-ef405480-28ab-11e9-82c3-8aa004bf17fd.jpg)
 
 
