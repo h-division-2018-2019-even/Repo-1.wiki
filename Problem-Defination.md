@@ -45,7 +45,7 @@ Step 1:Prepare a list of design objectives
 1.2 Prioritize the identified design objectives
 
 |Objectives|Rugged|Sowing accuracy|Multi seed sowing|User friendly|Sowing the seeds at specific distance|Use easily available source|Score|
-|----------|---1---|-2--------------|-3----------------|--4-----------|------5--------------------------------|----6-------
+|----------|------|---------------|-----------------|-------------|--------------------------------------|----------
 ----------------|------|
 |Rugged|***|0|0|1|1|1|3|
 |Sowing accuracy|1|***|1|1|1|1|5|
