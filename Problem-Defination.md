@@ -20,6 +20,10 @@ Designers:
 |1.|Whether it should carry seeds with it or not?|
 |2.|Should it cover the seed after sowing?|Functions
 |3.|At Once, what is the quantity of the seeds you want to load on it?|
+
+|Observations from Lit.Survey | Requirements|
+|-----------------------------|-------------|
+|
 # 1.1 Identify client's objectives
 
 step 1:Prepare a list of design objectives
