@@ -49,13 +49,9 @@ Step 1:Prepare a list of design objectives
 |Rugged|***|0|0|1|1|1|3|
 
 |Sowing accuracy|1|***|1|1|1|1|5|
-
 |Multi seed sowing|1|0|***|0|0|0|1|
-
 |User friendly|1|1|0|***|0|1|1|2|
-
 |Seeding the seeds at specific distance|1|1|1|0|1|***|4|
-
 |Use easily available source|1|1|0|1|1|***|
 
 Rank the objectives in order of decreasing value of importance and the list is
