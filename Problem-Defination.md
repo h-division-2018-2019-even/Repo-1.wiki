@@ -75,7 +75,7 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 2. It should dig the ground for sowing.
 3. It should pour seeds one by one.
 4. It should cover the seeds with soil after sowing.
-5. It should notify the user once the seeds are exhausted.
+5. It should notify the user once the seeds get exhausted.
 6. It is controlled by Bluetooth module.
 7. It is completely a Automated Machine.
 
