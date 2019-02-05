@@ -59,7 +59,7 @@ Step 1:Prepare a list of design objectives
 
 # Problem definition 1.1
 
-Design a seed sowing bot which sows the seeds at specific distance and is able to sow the seeds accurately.It should use easily available source and multi seed sowing.
+Design a seed sowing bot which sows the seeds at specific distance and is should be able to carry by the user. It should be safety and user friendly.
 
 # 1.3 Identify the constraints
 
@@ -67,7 +67,11 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 
 2.It should be able to carry atleast of 300 g of seeds at a time.
 
-Design a seed sowing bot which sows the seeds at specific distance and is able to sow the seeds accurately.It should use easily available source and multi seed sowing.Cost of the machine should not exceed Rs.4000/-, Size of machine should around 40*50 sq cm and Weight of the machine should be within 4 kg, It should be able to carry atleast of 1 kg of seeds at a time.
+3.It should cover atleast 1 m per minute.
+
+4. Weight of  should not exceed 4 kg.  
+
+Design a seed sowing bot which sows the seeds at specific distance and is able to carry by the user. It should  be safety. Cost of the machine should not exceed Rs.4000/- and Weight of the machine should be within 4 kg, It should be able to carry atleast of 300 g of seeds at a time.
 
 # 1.4 Establish Functions
 
@@ -80,7 +84,9 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 7. It is completely a Automated Machine.
 
 ## Problem 
-Design a seed sowing Bot that is fart paced and user friendly in nature.The Bot should costs within Rs.4000/- it should be able to work at least for one hour on single charge while carrying 300 g of seeds.The bot is supposed to carry the seeds with it and dig the ground for sowing. The seeds should be dispensed one by one and cover them with soil after sowing. After all the seeds are exhausted it should notify completion of the user.    
+
+Design a seed sowing bot which sows the seeds at specific distance and is able to carry by the user. It should  be safety. Cost of the machine should not exceed Rs.4000/- and Weight of the machine should be within 4 kg, It should be able to carry atleast of 300 g of seeds at a time. The bot should carry seeds with it, dig the ground for sowing, should pour seeds one by one. It should be able to cover the seeds with soil after sowing and should notify the user once the seeds get exhausted. It is completely a Automated Machine.
+
  
 
 
