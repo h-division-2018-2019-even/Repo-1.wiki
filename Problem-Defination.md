@@ -77,7 +77,7 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 
 1. The bot should carry seeds with it.
 2. It should dig the ground for sowing.
-3. It should pour seeds one by one.
+3. It should pour five to six seeds at a time.
 4. It should cover the seeds with soil after sowing.
 5. It should notify the user once the seeds get exhausted.
 6. It is controlled by Bluetooth module.
@@ -85,7 +85,7 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 
 ## Problem 
 
-Design a seed sowing bot which sows the seeds at specific distance and is able to carry by the user. It should  be safety. Cost of the machine should not exceed Rs.4000/- and Weight of the machine should be within 4 kg, It should be able to carry atleast of 300 g of seeds at a time. The bot should carry seeds with it, dig the ground for sowing, should pour seeds one by one. It should be able to cover the seeds with soil after sowing and should notify the user once the seeds get exhausted. It is completely a Automated Machine.
+Design a seed sowing bot which sows the seeds at specific distance and is able to carry by the user. It should be safe(It should not have sharp edges). Cost of the machine should not exceed Rs.4000/- and Weight of the machine should be within 4 kg, It should be able to carry atleast of 300 g of seeds at a time. The bot should carry seeds with it, dig the ground for sowing, should pour five to six seeds at a time. It should be able to cover the seeds with soil after sowing and should notify the user once the seeds get exhausted. It is completely a Automated Machine.
 
  
 
