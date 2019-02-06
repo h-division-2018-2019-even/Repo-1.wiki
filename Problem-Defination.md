@@ -69,7 +69,7 @@ Design a seed sowing bot which sows the seeds at specific distance and is should
 
 3.It should cover atleast 1 m per minute.
 
-4. Weight of the machine should not exceed 4 kg.  
+4.Weight of the machine should not exceed 4 kg.  
 
 Design a seed sowing bot which sows the seeds at specific distance and is able to carry by the user. It should  be safety. Cost of the machine should not exceed Rs.4000/- and Weight of the machine should be within 4 kg, It should be able to carry atleast of 300 g of seeds at a time.
 
