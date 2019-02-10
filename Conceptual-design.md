@@ -4,4 +4,9 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 
 ## Inputs and output of the system
 
-|S.N0.|Inputs|
+|S.N0.|  Inputs  |  output  |
+|-----|----------|----------|
+|1|Energy|Energy|
+|2|Seeds|Dispensing|
+|3|Water|Sprinkling|
+
