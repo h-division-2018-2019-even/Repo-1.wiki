@@ -1,4 +1,4 @@
-##  Formulate the problem definition by listing the objectives
+## Problem definition by listing the objectives
 
 Design a seed sowing bot which sows the seeds at specific distance and is able to carry by the user. It should be safe(It should not have sharp edges). Cost of the machine should not exceed Rs.4000/- and Weight of the machine should be within 4 kg, It should be able to carry atleast of 300 g of seeds at a time. The bot should carry seeds with it, dig the ground for sowing, should pour five to six seeds at a time. It should be able to cover the seeds with soil after sowing and should notify the user once the seeds get exhausted. It is completely a Automated Machine.
 
@@ -19,7 +19,9 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 5. Covering the soil after sowing
 6. Sprinkling of water
 
-## 
-***
+## Morphological chart by exploring the other alternative means of achieving the functions
+| Function| Mean 1| Mean 2 | Mean 3 | Mean 4|
+|---------|-------|--------|--------|-------|
+|||
 
 
