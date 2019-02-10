@@ -10,3 +10,16 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 |2|Seeds|Dispensing|
 |3|Water|Sprinkling|
 
+## Functions of the system
+
+1. Motion in a straight line
+2. Storage of seeds
+3. Digging
+4. Dispersing of seeds
+5. Covering the soil after sowing
+6. Sprinkling of water
+
+## 
+***
+
+
