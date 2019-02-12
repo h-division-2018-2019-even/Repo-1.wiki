@@ -30,6 +30,7 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 |-|sow the seeds|
 |-|cover the soil|
 |-|watering the soil|
+|Indication to turn/stop|It will take turn/stop|
 
 
 ## Morphological chart by exploring the other alternative means of achieving the functions
@@ -37,6 +38,8 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 |---------|-------|--------|--------|-------|
 |Digging|Spade/shovel|Metal claw|Drilling|Excavator|
 |Storage system|Funnel|Box|Cylinder like structure|-|
-|Dispensing|
+|Dispensing|using wheels|a container with hole|shooter|
+|Locomotion|wheels|spider like|leg see mechanism|Bipedal walking|
+|
 
 
