@@ -19,6 +19,9 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 5. Covering the soil after sowing
 6. Sprinkling of water
 
+## User interaction
+
+
 ## Morphological chart by exploring the other alternative means of achieving the functions
 | Function| Mean 1| Mean 2 | Mean 3 | Mean 4|
 |---------|-------|--------|--------|-------|
