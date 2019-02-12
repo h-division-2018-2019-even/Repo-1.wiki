@@ -21,10 +21,22 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 
 ## User interaction
 
+|  User action  |  System Behaviour  |
+|---------------|--------------------|
+|Indication to start|Machine will start|
+|Setting the destiny| At last it will reach destiny as indicated|
+|Controlling the movements|It will move accordingly|
+|  -|dig the soil|
+|-|sow the seeds|
+|-|cover the soil|
+|-|watering the soil|
+
 
 ## Morphological chart by exploring the other alternative means of achieving the functions
 | Function| Mean 1| Mean 2 | Mean 3 | Mean 4|
 |---------|-------|--------|--------|-------|
-|||
+|Digging|Spade/shovel|Metal claw|Drilling|Excavator|
+|Storage system|Funnel|Box|Cylinder like structure|-|
+|Dispensing|
 
 
