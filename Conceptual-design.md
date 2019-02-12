@@ -30,13 +30,14 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 |-|sow the seeds|
 |-|cover the soil|
 |-|watering the soil|
-
+|Indication for turn/stop|It take turn/stop|
 
 ## Morphological chart by exploring the other alternative means of achieving the functions
 | Function| Mean 1| Mean 2 | Mean 3 | Mean 4|
 |---------|-------|--------|--------|-------|
 |Digging|Spade/shovel|Metal claw|Drilling|Excavator|
 |Storage system|Funnel|Box|Cylinder like structure|-|
+|Locomotion|Wheels|Spider structures||
 |Dispensing|
 
 
