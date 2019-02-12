@@ -40,7 +40,7 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 |Digging|Spade/shovel|Metal claw|Drilling|Excavator|
 |Storage system|Funnel|Box|Cylinder like structure|-|
 |Dispensing|using wheels|a container with hole|shooter|
-|Locomotion|wheels|spider like|leg see mechanism|Bipedal walking|
+|Locomotion|wheels|spider legged|Crwaler|Bipedal walking|
 |Obstacle detection|IR sensor|Ultrasonic sensor|Magnetic sensor|Acustic sensor(mechanical waves)|
 
 
