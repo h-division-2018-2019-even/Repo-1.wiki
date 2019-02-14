@@ -29,6 +29,7 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 |Indication to start|Machine will start|
 |-|Asks for the input|
 |Setting the distance|Accepts the input|
+|-|Detects the obstacle if there any|
 |Controlling the movements|It will move accordingly|
 |-|dig the soil|
 |-|sow the seeds|
