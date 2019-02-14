@@ -10,6 +10,9 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 |2|Seeds|Dispensing|
 |3|Water|Sprinkling|
 
+## Black Box Representation
+
+
 ## Functions of the system
 
 1. Motion in a straight line
