@@ -17,20 +17,20 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 ## Functions of the system
 
 1. Motion in a straight line
-2. Storage of seeds
-3. Digging
-4. Dispersing of seeds
-5. Covering the soil after sowing
-6. Sprinkling of water
+2. Digging
+3. Dispersing of seeds
+4. Covering the soil after sowing
+5. Sprinkling of water
 
 ## User interaction
 
 |  User action  |  System Behaviour  |
 |---------------|--------------------|
 |Indication to start|Machine will start|
-|Setting the destiny| At last it will reach destiny as indicated|
+|-|Asks for the input|
+|Setting the distance|Accepts the input|
 |Controlling the movements|It will move accordingly|
-|  -|dig the soil|
+|-|dig the soil|
 |-|sow the seeds|
 |-|cover the soil|
 |-|watering the soil|
