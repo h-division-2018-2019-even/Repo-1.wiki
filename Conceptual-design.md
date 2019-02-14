@@ -39,6 +39,9 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 ## Functional Tree
 ![](https://user-images.githubusercontent.com/46964727/52769437-4be30280-3056-11e9-9a53-d5d9a0888322.png)
 
+## Glass Box
+
+
 
 ## Morphological chart by exploring the other alternative means of achieving the functions
 | Function| Mean 1| Mean 2 | Mean 3 | Mean 4|
