@@ -11,6 +11,7 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 |3|Water|Sprinkling|
 
 ## Black Box Representation
+![](https://user-images.githubusercontent.com/46964727/52769281-dd9e4000-3055-11e9-9f3c-81590c0fc503.png)
 
 
 ## Functions of the system
@@ -34,6 +35,8 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 |-|cover the soil|
 |-|watering the soil|
 |Indication to turn/stop|It will take turn/stop|
+
+## Functional Tree
 
 
 ## Morphological chart by exploring the other alternative means of achieving the functions
