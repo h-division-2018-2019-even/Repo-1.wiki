@@ -37,6 +37,7 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 |Indication to turn/stop|It will take turn/stop|
 
 ## Functional Tree
+![](https://user-images.githubusercontent.com/46964727/52769437-4be30280-3056-11e9-9a53-d5d9a0888322.png)
 
 
 ## Morphological chart by exploring the other alternative means of achieving the functions
