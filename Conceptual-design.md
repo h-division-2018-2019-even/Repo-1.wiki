@@ -45,14 +45,5 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 
 
 ## Morphological chart by exploring the other alternative means of achieving the functions
-| Function| Mean 1| Mean 2 | Mean 3 | Mean 4|
-|---------|-------|--------|--------|-------|
-|Mode of Interaction|Pressing the buttons|Blutooth|-|-|
-|Digging|Spade/shovel|Metal claw|Drilling|Excavator|
-|Storage system|Funnel|Box|Cylinder like structure|-|
-|Dispensing|using wheels|a container with hole|shooter|
-|Locomotion|wheels|spider legged|Crwaler|Bipedal walking|
-|Obstacle detection|IR sensor|Ultrasonic sensor|Magnetic sensor|Acustic sensor(mechanical waves)|
-
 
 
