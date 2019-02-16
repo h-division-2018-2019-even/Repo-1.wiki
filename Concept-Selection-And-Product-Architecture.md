@@ -7,6 +7,5 @@
 |4.|User friendly|4|
 
 ## PUGH Chart
-|Objectives|Weightage|Design Idea|Design Idea|Design Idea|Design Idea|
-                          1             2        3            4    
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|    
 |----------|---------|-----------|-----------|-----------|-----------|
