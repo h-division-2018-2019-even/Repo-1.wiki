@@ -9,3 +9,7 @@
 ## PUGH Chart
 |Objectives| Weightage|Design Idea 1|Design Idea 2| Design Idea 3| Design Idea 4|    
 |----------|----------|-------------|-------------|--------------|--------------|
+|Portable|8|
+|Safety|6|
+|Sowing|5|
+|User friendly|4|
