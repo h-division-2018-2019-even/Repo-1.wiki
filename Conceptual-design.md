@@ -46,4 +46,5 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 
 ## Morphological chart by exploring the other alternative means of achieving the functions
 
+![](https://user-images.githubusercontent.com/46964727/52895148-4b747400-31dc-11e9-8fd5-d5a5a089a96d.jpg)
 
