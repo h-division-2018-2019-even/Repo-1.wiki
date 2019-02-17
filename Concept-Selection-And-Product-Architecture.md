@@ -49,8 +49,8 @@ The Best Concept selected is
 |               |Energy   |          |      |
 |---------------|---------|----------|------|
 |               |Movements|Processing|Sowing|
-|Energy Interaction||||
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|Energy Interaction|1|||
+|Data Interaction|1|||
+|Material Interaction|0|||
+|Spatial Interaction|0|||
 
