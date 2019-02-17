@@ -24,3 +24,8 @@ The Best Concept selected is
 ||Safety|||
 ||Sowing|||
 ||User friendly|||
+|---------------|---------|-----------|-------------|
+|2|Portable|||
+||Safety|||
+||Sowing|||
+||User friendly|||
