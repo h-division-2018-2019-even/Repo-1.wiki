@@ -67,3 +67,26 @@ Explanation:
 |Material Interaction|0|||
 |Spatial Interaction|0|||
 
+Explanation:
+
+
+|                  |Processing|      |      |
+|------------------|------|----------|------|                 
+|                  |Energy|Movements|Sowing|
+|Energy Interaction|1|||
+|Data Interaction|1|||
+|Material Interaction|0|||
+|Spatial Interaction|0|||
+
+Explanation:
+
+
+|                  |Sowing|      |      |
+|------------------|------|----------|------|                 
+|                  |Energy|Movements|Processing|
+|Energy Interaction|1|||
+|Data Interaction|1|||
+|Material Interaction|0|||
+|Spatial Interaction|0|||
+
+Explanation:
