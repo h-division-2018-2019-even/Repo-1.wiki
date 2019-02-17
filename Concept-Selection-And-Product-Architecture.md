@@ -20,19 +20,19 @@ The Best Concept selected is
 ## Justifications:
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-|1|Portable|||
-Safety|||
-Sowing|||
-User friendly|||
-|2|Portable|||
-||Safety|||
-||Sowing|||
-||User friendly|||
-|3|Portable|||
-||Safety|||
-||Sowing|||
-||User friendly|||
-|4|Portable|||
-||Safety|||
-||Sowing|||
-||User friendly|||
+|1|Portable|8||
+||Safety|6||
+||Sowing|5||
+||User friendly|4||
+|2|Portable|8||
+||Safety|6||
+||Sowing|5||
+||User friendly|4||
+|3|Portable|8||
+||Safety|6||
+||Sowing|5||
+||User friendly|4||
+|4|Portable|8||
+||Safety|6||
+||Sowing|5||
+||User friendly|4||
