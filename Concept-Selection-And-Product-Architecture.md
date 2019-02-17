@@ -46,7 +46,7 @@ The Best Concept selected is
 |4|Sowing|
 
 ## Interaction Details:
-|               |      Energy        |      |
+|               |Energy   |          |      |
 |---------------|---------|----------|------|
 |               |Movements|Processing|Sowing|
 |Energy Interaction|
