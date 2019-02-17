@@ -37,5 +37,17 @@ The Best Concept selected is
 ||Sowing|5||
 ||User friendly|4||
 
-## 
+## Identified Sub Systems list:
+|Sl.No| Sub System Name|
+|-----|----------------|
+|1|Energy|
+|2|Movements|
+|3|Processing|
+|4|Sowing|
+
+## Interaction Details:
+|                               Energy                             |
+|------------------------------------------------------------------|
+|               |Movements|Processing|Sowing|
+
 
