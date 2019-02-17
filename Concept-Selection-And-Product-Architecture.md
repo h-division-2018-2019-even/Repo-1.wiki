@@ -19,6 +19,7 @@ The Best Concept selected is
 
 ## Justifications:
 |Design Idea No.|Objective|Score given|Justification|
+|---------------|---------|-----------|-------------|
 |1|Portable|||
 ||Safety|||
 ||Sowing|||
