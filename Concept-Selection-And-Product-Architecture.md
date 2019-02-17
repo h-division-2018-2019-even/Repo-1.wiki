@@ -21,9 +21,9 @@ The Best Concept selected is
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
 |1|Portable|||
-||Safety|||
-||Sowing|||
-||User friendly|||
+Safety|||
+Sowing|||
+User friendly|||
 |2|Portable|||
 ||Safety|||
 ||Sowing|||
