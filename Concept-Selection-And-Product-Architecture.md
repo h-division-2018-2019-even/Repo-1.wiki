@@ -54,3 +54,16 @@ The Best Concept selected is
 |Material Interaction|0|||
 |Spatial Interaction|0|||
 
+Explanation:
+
+
+
+
+|                  | Movements|      |      |
+|------------------|------|----------|------|                 
+|                  |Energy|Processing|Sowing|
+|Energy Interaction|1|||
+|Data Interaction|1|||
+|Material Interaction|0|||
+|Spatial Interaction|0|||
+
