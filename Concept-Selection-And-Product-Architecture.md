@@ -20,14 +20,14 @@ The Best Concept selected is
 ## Justifications:
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-|1|Portable|8||
-||Safety|6||
-||Sowing|5||
-||User friendly|4||
-|2|Portable|8||
-||Safety|6||
-||Sowing|5||
-||User friendly|4||
+|1|Portable|D|Can be portable, as it is big  its not that easy|
+||Safety|D|Not that safe because soil driller is used|
+||Sowing|D|Do not have mechanism for sowing|
+||User friendly|D|It have drawbacks, so not user friendly|
+|2|Portable|8|
+||Safety|6|
+||Sowing|10||
+||User friendly|4|
 |3|Portable|8||
 ||Safety|6||
 ||Sowing|5||
@@ -55,8 +55,6 @@ The Best Concept selected is
 |Spatial Interaction|0|||
 
 Explanation:
-
-
 
 
 |                  | Movements|      |      |
