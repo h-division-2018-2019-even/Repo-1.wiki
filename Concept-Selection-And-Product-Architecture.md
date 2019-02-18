@@ -9,11 +9,11 @@
 ## PUGH Chart
 |Objectives| Weightage|Design Idea 1|Design Idea 2| Design Idea 3| Design Idea 4|    
 |----------|----------|-------------|-------------|--------------|--------------|
-|Portable|8|
-|Safety|6|
-|Sowing|5|
-|User friendly|4|
-|Total||||||
+|Portable|8|D|+|-|0|
+|Safety|6|D|+|--|0|
+|Sowing|5|D|++|0|-|
+|User friendly|4|D|+|--|-|
+|Total|23|0|28-|28|-9|
 
 The Best Concept selected is 
 
