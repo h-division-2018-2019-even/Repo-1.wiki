@@ -41,36 +41,36 @@ The Best Concept selected is
 |Sl.No|Sub System Name|
 |-----|----------------|
 |1|Digging unit|
-|2|Movements|
+|2||
 |3|Processing|
 |4|Sowing|
 
 ## Interaction Details:
-|               |Energy   |          |      |
+|               Digging                 |
 |---------------|---------|----------|------|
-|               |Movements|Processing|Sowing|
-|Energy Interaction|1|||
-|Data Interaction|1|||
-|Material Interaction|0|||
-|Spatial Interaction|0|||
+|               |sowing unit|Soil covering unit|Watering unit|
+|Energy Interaction|0|0|0|
+|Data Interaction|1|1|1|
+|Material Interaction|0|0|0|
+|Spatial Interaction|1|1|1|
 
 Explanation:
 
 
-|                  | Movements|      |      |
+|                  Sowing unit      |
 |------------------|------|----------|------|                 
-|                  |Energy|Processing|Sowing|
-|Energy Interaction|1|||
-|Data Interaction|1|||
-|Material Interaction|0|||
-|Spatial Interaction|0|||
+|                  |Digging unit|Soil covering unit|Watering unit|
+|Energy Interaction|0|0|0|
+|Data Interaction|1|1|1|
+|Material Interaction|0|0|0|
+|Spatial Interaction|1|1|1|
 
 Explanation:
 
 
-|                  |Processing|      |      |
+|                Soil covering unit      |
 |------------------|------|----------|------|                 
-|                  |Energy|Movements|Sowing|
+|                  |Digging unit|Sowing unit|Watering unit|
 |Energy Interaction|1|||
 |Data Interaction|1|||
 |Material Interaction|0|||
