@@ -38,17 +38,19 @@ The Best Concept selected is
 ||User friendly|4|As it is not that efficient enough to work, it is not user friend|
 
 ## Identified Sub Systems list:
-|Sl.No|Sub System Name|
-|-----|----------------|
+|Subsystem no.|Subsystem Name|
+|-------------|----------------|
 |1|Digging unit|
-|2||
-|3|Processing|
-|4|Sowing|
+|2|sowing unit|
+|3|Soil covering unit|
+|4|Watering unit|
+
 
 ## Interaction Details:
-|               Digging                 |
-|---------------|---------|----------|------|
+|               Digging                                      |
+|------------------------------------------------------------|
 |               |sowing unit|Soil covering unit|Watering unit|
+|---------------|-----------|------------------|-------------|
 |Energy Interaction|0|0|0|
 |Data Interaction|1|1|1|
 |Material Interaction|0|0|0|
@@ -57,9 +59,10 @@ The Best Concept selected is
 Explanation:
 
 
-|                  Sowing unit      |
-|------------------|------|----------|------|                 
+|                  Sowing unit                                   |
+|----------------------------------------------------------------|             
 |                  |Digging unit|Soil covering unit|Watering unit|
+|------------------|------------|------------------|-------------|   
 |Energy Interaction|0|0|0|
 |Data Interaction|1|1|1|
 |Material Interaction|0|0|0|
@@ -68,23 +71,25 @@ Explanation:
 Explanation:
 
 
-|                Soil covering unit      |
-|------------------|------|----------|------|                 
+|                Soil covering unit                       |
+|---------------------------------------------------------|              
 |                  |Digging unit|Sowing unit|Watering unit|
-|Energy Interaction|1|||
-|Data Interaction|1|||
-|Material Interaction|0|||
-|Spatial Interaction|0|||
+|------------------|------------|-----------|-------------|  
+|Energy Interaction|0|0|0|
+|Data Interaction|1|1|1|
+|Material Interaction|0|0|0|
+|Spatial Interaction|1|1|1|
 
 Explanation:
 
 
-|                  |Sowing|      |      |
-|------------------|------|----------|------|                 
-|                  |Energy|Movements|Processing|
-|Energy Interaction|1|||
-|Data Interaction|1|||
-|Material Interaction|0|||
-|Spatial Interaction|0|||
+|            Watering unit                                    |
+|-------------------------------------------------------------|             
+|                  |Digging unit|Sowing unit|Soil covering unit| 
+|------------------|------------|-----------|------------------|   
+|Energy Interaction|0|0|0|
+|Data Interaction|1|1|1|
+|Material Interaction|0|0|0|
+|Spatial Interaction|1|1|1|
 
 Explanation:
