@@ -59,7 +59,7 @@ The Best Concept selected is
 
 Explanation:
 
-
+![](https://github.com/h-division-2018-2019-even/Repo-1/blob/master/Screenshot%20(8).png)
 # Comparision with subsystem Sowing unit(2)                                             
 |                  |Digging unit(1)|Soil covering unit(3)|Watering unit(4)|
 |------------------|---------------|---------------------|----------------|   
