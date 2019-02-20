@@ -48,7 +48,6 @@ The Best Concept selected is
 
 ## Interaction Details:
 |               Digging                                      |
-|------------------------------------------------------------|
 |               |sowing unit|Soil covering unit|Watering unit|
 |---------------|-----------|------------------|-------------|
 |Energy Interaction|0|0|0|
@@ -60,7 +59,7 @@ Explanation:
 
 
 |                  Sowing unit                                   |
-|----------------------------------------------------------------|             
+          
 |                  |Digging unit|Soil covering unit|Watering unit|
 |------------------|------------|------------------|-------------|   
 |Energy Interaction|0|0|0|
@@ -71,8 +70,7 @@ Explanation:
 Explanation:
 
 
-|                Soil covering unit                       |
-|---------------------------------------------------------|              
+|                Soil covering unit                       |     
 |                  |Digging unit|Sowing unit|Watering unit|
 |------------------|------------|-----------|-------------|  
 |Energy Interaction|0|0|0|
@@ -83,8 +81,7 @@ Explanation:
 Explanation:
 
 
-|            Watering unit                                    |
-|-------------------------------------------------------------|             
+|            Watering unit                                    |          
 |                  |Digging unit|Sowing unit|Soil covering unit| 
 |------------------|------------|-----------|------------------|   
 |Energy Interaction|0|0|0|
