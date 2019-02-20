@@ -38,6 +38,7 @@ The Best Concept selected is
 ||User friendly|4|As it is not that efficient enough to work, it is not user friend|
 
 ## Identified Sub Systems list:
+
 |Subsystem no.|Subsystem Name|
 |-------------|----------------|
 |1|Digging unit|
@@ -46,10 +47,11 @@ The Best Concept selected is
 |4|Watering unit|
 
 
-## Interaction Details:
-# Comparision with subsystem Digging unit                                      |
-|               |sowing unit|Soil covering unit|Watering unit|
-|---------------|-----------|------------------|-------------|
+# Interaction Details:
+
+## Comparision with subsystem Digging unit(1)                                      |
+|               |sowing unit(2)|Soil covering unit(3)|Watering unit4)|
+|---------------|--------------|---------------------|---------------|
 |Energy Interaction|0|0|0|
 |Data Interaction|1|1|1|
 |Material Interaction|0|0|0|
@@ -58,9 +60,9 @@ The Best Concept selected is
 Explanation:
 
 
-# Comparision with subsystem Sowing unit                                             
-|                  |Digging unit|Soil covering unit|Watering unit|
-|------------------|------------|------------------|-------------|   
+# Comparision with subsystem Sowing unit(2)                                             
+|                  |Digging unit(1)|Soil covering unit(3)|Watering unit(4)|
+|------------------|---------------|---------------------|----------------|   
 |Energy Interaction|0|0|0|
 |Data Interaction|1|1|1|
 |Material Interaction|0|0|0|
@@ -69,9 +71,9 @@ Explanation:
 Explanation:
 
 
-# Comparision with subsystem Soil covering unit                       |     
-|                  |Digging unit|Sowing unit|Watering unit|
-|------------------|------------|-----------|-------------|  
+# Comparision with subsystem Soil covering unit(3)                       |     
+|                  |Digging unit(1)|Sowing unit(2)|Watering unit(4)|
+|------------------|---------------|--------------|----------------|  
 |Energy Interaction|0|0|0|
 |Data Interaction|1|1|1|
 |Material Interaction|0|0|0|
@@ -80,12 +82,12 @@ Explanation:
 Explanation:
 
 
- # Comparision with subsystem Watering unit                                    |          
-|                  |Digging unit|Sowing unit|Soil covering unit| 
-|------------------|------------|-----------|------------------|   
+ ## Comparision with subsystem Watering unit(4)                                    |          
+|                  |Digging unit(1)|Sowing unit(3)|Soil covering unit(4)| 
+|------------------|---------------|--------------|---------------------|   
 |Energy Interaction|0|0|0|
-|Data Interaction|1|1|1|
+|Data Interaction|0|0|1|
 |Material Interaction|0|0|0|
-|Spatial Interaction|1|1|1|
+|Spatial Interaction|0|1|1|
 
 Explanation:
