@@ -57,7 +57,8 @@ The Best Concept selected is
 ![](https://user-images.githubusercontent.com/46964727/53140699-96630280-35b3-11e9-899d-155a9797d45a.png)
 
 ## Component Hierarchy:
- 
+ ![](https://user-images.githubusercontent.com/46964727/53143754-6b7eab80-35bf-11e9-883b-e1c0f9d8fffa.png)
+
 ## Interaction Details:
 
 ## Comparision with subsystem Digging unit(1)                                      |
