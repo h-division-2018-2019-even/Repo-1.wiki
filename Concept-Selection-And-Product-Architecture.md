@@ -1,4 +1,5 @@
 ## Weights Assigned to prioritized objectives
+
 |Sl.No|Objectives| Weightage|
 |-----|----------|----------|
 |1.|Portable|8|
@@ -7,6 +8,7 @@
 |4.|User friendly|4|
 
 ## PUGH Chart
+
 |Objectives| Weigtage|Design Idea 1|Design Idea 2| Design Idea 3| Design Idea 4|    
 |----------|----------|-------------|-------------|--------------|--------------|
 |Portable|8|D|+|-|0|
@@ -67,9 +69,13 @@
 |Energy Interaction|0|0|0|
 |Data Interaction|1|1|1|
 |Material Interaction|0|0|0|
-|Spatial Interaction|1|1|1|
+|Spatial Interaction|0|0|0|
 
 Explanation:
+*No Energy interaction between  Digging unit and sowing unit,Digging unit and Soil covering unit, Digging unit and Watering unit.
+*There should be some data interaction between all subsystems, means if one subsystem dose not work, next subsystem should stop working.
+*No Material Interaction between  Digging unit and sowing unit,Digging unit and Soil covering unit, Digging unit and Watering unit.
+*No Spatial Interaction between  Digging unit and sowing unit,Digging unit and Soil covering unit, Digging unit and Watering unit.
 
 # Comparision with subsystem Sowing unit(2)                                             
 |                  |Digging unit(1)|Soil covering unit(3)|Watering unit(4)|
@@ -77,10 +83,13 @@ Explanation:
 |Energy Interaction|0|0|0|
 |Data Interaction|1|1|1|
 |Material Interaction|0|0|0|
-|Spatial Interaction|1|1|1|
+|Spatial Interaction|0|0|0|
 
 Explanation:
-
+*No Energy interaction between sowing unit and Digging unit, sowing unit and Soil covering unit, sowing unit and Watering unit.
+*There should be some data interaction between all subsystems, means if one subsystem dose not work, next subsystem should stop working.
+*No Material Interaction between sowing unit and Digging unit, sowing unit and Soil covering unit, sowing unit and Watering unit. 
+**No Material Interaction between sowing unit and Digging unit, sowing unit and Soil covering unit, sowing unit and Watering unit. 
 
 # Comparision with subsystem Soil covering unit(3)                            
 |                  |Digging unit(1)|Sowing unit(2)|Watering unit(4)|
@@ -88,17 +97,24 @@ Explanation:
 |Energy Interaction|0|0|0|
 |Data Interaction|1|1|1|
 |Material Interaction|0|0|0|
-|Spatial Interaction|1|1|1|
+|Spatial Interaction|0|0|0|
 
 Explanation:
+*No Energy interaction between Soil covering unit and Digging unit, Soil covering unit and sowing unit, Soil covering unit and Watering unit.
+*There should be some data interaction between all subsystems, means if one subsystem dose not work, next subsystem should stop working.
+*No Material Interaction between Soil covering unit and Digging unit, Soil covering unit and sowing unit, Soil covering unit and Watering unit.
+*No Material Interaction between Soil covering unit and Digging unit, Soil covering unit and sowing unit, Soil covering unit and Watering unit.
 
-
- ## Comparision with subsystem Watering unit(4)                                    |          
-|                  |Digging unit(1)|Sowing unit(3)|Soil covering unit(4)| 
+ ## Comparision with subsystem Watering unit(4)                                             
+|                  |Digging unit(1)|Sowing unit(2)|Soil covering unit(3)| 
 |------------------|---------------|--------------|---------------------|   
 |Energy Interaction|0|0|0|
-|Data Interaction|0|0|1|
+|Data Interaction|1|1|1|
 |Material Interaction|0|0|0|
-|Spatial Interaction|0|1|1|
+|Spatial Interaction|0|0|0|
 
 Explanation:
+*No Energy interaction between Watering unit and Digging unit,Watering unit and sowing unit, Watering unit and Soil covering unit and sowing unit.
+*There should be some data interaction between all subsystems, means if one subsystem dose not work, next subsystem should stop working.
+*No Material Interaction between  Watering unit and Digging unit,Watering unit and sowing unit, Watering unit and Soil covering unit and sowing unit.
+*No Material Interaction between  Watering unit and Digging unit,Watering unit and sowing unit, Watering unit and Soil covering unit and sowing unit.
