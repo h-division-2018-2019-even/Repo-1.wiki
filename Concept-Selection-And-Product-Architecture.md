@@ -42,6 +42,8 @@ The Best Concept selected is
 
 ## Clustering of functions and sub-functions into subsystems in glass-box:
 
+![](https://user-images.githubusercontent.com/46964727/53140618-53089400-35b3-11e9-8f03-b83e2daafa11.png)
+
 ## Identified Sub Systems list:
 
 |Subsystem no.|Subsystem Name|
@@ -50,6 +52,8 @@ The Best Concept selected is
 |2|sowing unit|
 |3|Soil covering unit|
 |4|Watering unit|
+
+## Functional Tree:
 
 
 # Interaction Details:
