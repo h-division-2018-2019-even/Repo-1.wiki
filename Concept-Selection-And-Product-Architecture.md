@@ -54,9 +54,11 @@ The Best Concept selected is
 |4|Watering unit|
 
 ## Functional Tree:
+![](https://user-images.githubusercontent.com/46964727/53140699-96630280-35b3-11e9-899d-155a9797d45a.png)
 
-
-# Interaction Details:
+## Component Hierarchy:
+ 
+## Interaction Details:
 
 ## Comparision with subsystem Digging unit(1)                                      |
 |               |sowing unit(2)|Soil covering unit(3)|Watering unit4)|
