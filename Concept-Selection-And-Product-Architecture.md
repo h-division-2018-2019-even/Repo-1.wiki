@@ -20,10 +20,10 @@
 ## Justifications:
 |Design Idea No.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-|1|Portable|D|-|
-||Safety|D|-|
-||Sowing|D|-|
-||User friendly|D|-|
+|1|Portable|Datum|-|
+||Safety|Datum|-|
+||Sowing|Datum|-|
+||User friendly|Datum|-|
 |2|Portable|8|Easily portable because of less weight|
 ||Safety|6|Saftey enough as we used proper materials in proper way|
 ||Sowing|10|Efficiently sows the seeds|
@@ -62,8 +62,8 @@
 ## Interaction Details:
 
 ## Comparision with subsystem Digging unit(1)                                      |
-|               |sowing unit(2)|Soil covering unit(3)|Watering unit4)|
-|---------------|--------------|---------------------|---------------|
+|               |sowing unit(2)|Soil covering unit(3)|Watering unit(4)|
+|---------------|--------------|---------------------|----------------|
 |Energy Interaction|0|0|0|
 |Data Interaction|1|1|1|
 |Material Interaction|0|0|0|
@@ -82,7 +82,7 @@ Explanation:
 Explanation:
 
 
-# Comparision with subsystem Soil covering unit(3)                       |     
+# Comparision with subsystem Soil covering unit(3)                            
 |                  |Digging unit(1)|Sowing unit(2)|Watering unit(4)|
 |------------------|---------------|--------------|----------------|  
 |Energy Interaction|0|0|0|
