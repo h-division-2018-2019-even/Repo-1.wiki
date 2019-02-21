@@ -15,7 +15,7 @@
 |User friendly|4|D|+|--|-|
 |Total|23|0|28|-28|-9|
 
-The Best Concept selected is 
+## The Best Concept selected is Design Idea 2
 
 ## Justifications:
 |Design Idea No.|Objective|Score given|Justification|
