@@ -40,6 +40,8 @@ The Best Concept selected is
 ## Selected Design
 ![](https://user-images.githubusercontent.com/46964727/53140410-9282b080-35b2-11e9-9a05-1418dc24476b.jpg)
 
+## Clustering of functions and sub-functions into subsystems in glass-box:
+
 ## Identified Sub Systems list:
 
 |Subsystem no.|Subsystem Name|
