@@ -38,6 +38,7 @@ The Best Concept selected is
 ||User friendly|4|As it is not that efficient enough to work, it is not user friend|
 
 ## Selected Design
+![](https://user-images.githubusercontent.com/46964727/53140410-9282b080-35b2-11e9-9a05-1418dc24476b.jpg)
 
 ## Identified Sub Systems list:
 
