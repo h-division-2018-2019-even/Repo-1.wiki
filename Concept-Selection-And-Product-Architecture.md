@@ -40,8 +40,7 @@
 ||User friendly|4|As it is not that efficient enough to work, it is not user friend|
 
 ## Selected Design
-![](https://user-images.githubusercontent.com/46964727/53140410-9282b080-35b2-11e9-9a05-1418dc24476b.jpg)
-
+![](https://user-images.githubusercontent.com/46964727/53509707-60a5a880-3ae2-11e9-8361-48e256947aeb.jpg)
 ## Clustering of functions and sub-functions into subsystems in glass-box:
 
 ![](https://user-images.githubusercontent.com/46964727/53140618-53089400-35b3-11e9-8f03-b83e2daafa11.png)
