@@ -50,7 +50,7 @@
 |Subsystem no.|Subsystem Name|
 |-------------|----------------|
 |1|Digging unit|
-|2|sowing unit|
+|2|Sowing unit|
 |3|Soil covering unit|
 |4|Watering unit|
 
