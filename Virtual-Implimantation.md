@@ -9,10 +9,8 @@
 |5|Container|Acrylic sheet|Transparant,Strong, tough|1|Cutting and bending|
 |6|Nuts and bolts|Steel|-|20|-|
 |7|Relay|-|2 channel relay|1|-|
-
 |9|DC motor|-|3 kgcm|2|-|
 |10|Sheet|Acrylic|strong,Tough|1|Cutting and welding|
-||
 
 ##Sprinkling
 
