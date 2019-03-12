@@ -9,7 +9,7 @@
 |5|Container|Acrylic sheet|Transparant,Strong, tough|1|Cutting and bending|
 |6|Nuts and bolts|Steel|-|20|-|
 |7|Relay|-|2 channel relay|1|-|
-|8|DC motor|-|100 rpm|-|
+
 |9|DC motor|-|3 kgcm|2|-|
 |10|Sheet|Acrylic|strong,Tough|1|Cutting and welding|
 ||
@@ -18,3 +18,7 @@
 
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |-----|-------------|-------------------------------------|------------------------|--------|------------------------|
+|1|DC motor|-|100 rpm|-|
+|2|Tank|plastic|-|1|-|
+|3|Tap|plastic|-|1|-|
+|4|IR sensor|-|-|1|-|
