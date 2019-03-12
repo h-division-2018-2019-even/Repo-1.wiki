@@ -1,5 +1,5 @@
-*Bill of materials
-**Seed sowing
+# Bill of materials
+## Seed sowing
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |-----|-------------|-------------------------------------|------------------------|--------|------------------------|
 |1|Stepper motor|-|28BYJ48|1|-|
@@ -13,7 +13,8 @@
 |9|DC motor|-|3 kgcm|2|-|
 |10|Sheet|Acrylic|strong,Tough|1|Cutting and welding|
 ||
-**Sprinkling
+
+##Sprinkling
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |-----|-------------|-------------------------------------|------------------------|--------|------------------------|
 |
