@@ -17,6 +17,9 @@
 **2.Seed Sowing**
 
 **3D Modelling**
+![](https://user-images.githubusercontent.com/46964727/54280627-eb47d680-45bd-11e9-8e06-b76367d1f35f.png)
+
+**Circuit Diagram**
 
 # Bill of materials
 ## Seed sowing
