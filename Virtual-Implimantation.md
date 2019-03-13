@@ -43,6 +43,7 @@
 ![](https://user-images.githubusercontent.com/46964727/54280632-edaa3080-45bd-11e9-85ba-4a43e4201966.png)
 
 ## Flow Chart
+
 ![](https://user-images.githubusercontent.com/46964727/54297471-f4946b80-45dc-11e9-8b19-d2d9317b5310.png)
 
 # 3.SOIL COVERING
@@ -56,6 +57,7 @@
 ![](https://user-images.githubusercontent.com/46964727/54297467-f3fbd500-45dc-11e9-823e-16fddb2cc0eb.png)
 
 ## Bill of materials
+
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |-----|-------------|-------------------------------------|------------------------|--------|------------------------|
 |1|Sheet|Acrylic|strong,Tough|1|Cutting and welding|
@@ -63,12 +65,14 @@
 
 
 
-#4.SPRINKLING
+# 4.SPRINKLING
 
 ##3D Modelling
+
 ![](https://user-images.githubusercontent.com/46991503/54281387-a45ae080-45bf-11e9-91f8-2b828d4135c7.png)
 
 ##Circuit Diagram
+
 ![](https://user-images.githubusercontent.com/46991503/54281392-a755d100-45bf-11e9-92e7-f3b79f20cde9.png)
 
 ## Bill of materials
@@ -81,6 +85,7 @@
 |4|IR sensor|-|-|1|-|
 
 ## Seed sowing
+
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |-----|-------------|-------------------------------------|------------------------|--------|------------------------|
 |1|Stepper motor|-|28BYJ48|1|-|
