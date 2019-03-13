@@ -1,8 +1,8 @@
 # SUBSYSTEMS:
 
-**1. DIGGING AND MOVEMENT**
+## Movement and Digging
 
-**3D Modelling**
+##3D Modelling
 
 ![](https://user-images.githubusercontent.com/46964727/54280099-aa02f700-45bc-11e9-8dcf-3ddbac32344e.png)
 
@@ -10,11 +10,20 @@
 
 ![](https://user-images.githubusercontent.com/46964727/54280104-ab342400-45bc-11e9-809c-136868cee72a.png)
 
-**Circuit Diagram **
+##Circuit Diagram 
 ![](https://user-images.githubusercontent.com/46964727/54280371-55ac4700-45bd-11e9-99bd-ecfc0b8e1b7e.png)
 
-**Flow Chart**
+##Flow Chart
 ![](https://user-images.githubusercontent.com/46964727/54297399-c878ea80-45dc-11e9-8dc3-a4f63ec1a4f0.png)
+
+
+|Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
+|-----|-------------|-------------------------------------|------------------------|--------|------------------------|
+|1|Jumper wires|Male to Female and Female to Female|20|-|
+|2|Wifi module|-|ESP8266|1|-|
+|3|Breadboard|White plastic|440 points|1|-|
+|4|Relay|-|2 channel relay|1|-|
+|5|DC motor|-|3 kgcm|2|-|
 
 **2.Seed Sowing**
 
@@ -72,17 +81,6 @@
 |1|Sheet|Acrylic|strong,Tough|1|Cutting and welding|
 |2|Nuts and bolts|Steel|-|2|-|
 
-## Digging
 
-|Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
-|-----|-------------|-------------------------------------|------------------------|--------|------------------------|
 
-## Movement
 
-|Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
-|-----|-------------|-------------------------------------|------------------------|--------|------------------------|
-|1|Jumper wires|Male to Female and Female to Female|20|-|
-|2|Wifi module|-|ESP8266|1|-|
-|3|Breadboard|White plastic|440 points|1|-|
-|4|Relay|-|2 channel relay|1|-|
-|5|DC motor|-|3 kgcm|2|-|
