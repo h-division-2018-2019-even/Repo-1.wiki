@@ -28,11 +28,15 @@
 ![](https://user-images.githubusercontent.com/46964727/54280632-edaa3080-45bd-11e9-85ba-4a43e4201966.png)
 
 **Flow Chart**
+![](https://user-images.githubusercontent.com/46964727/54297467-f3fbd500-45dc-11e9-823e-16fddb2cc0eb.png)
 
 **3.SOIL COVERING**
 
 **3D Modelling**
 ![](https://user-images.githubusercontent.com/46991503/54281147-1a127c80-45bf-11e9-9688-9cff34430b9f.png)
+
+**Flow Chart**
+
 
 **4.SPRINKLING**
 
