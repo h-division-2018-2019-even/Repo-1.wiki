@@ -29,6 +29,12 @@
 
 **4.SPRINKLING**
 
+**3D Modelling**
+![](https://user-images.githubusercontent.com/46991503/54281387-a45ae080-45bf-11e9-91f8-2b828d4135c7.png)
+
+
+Circuit Diagrams
+
 # Bill of materials
 ## Seed sowing
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
