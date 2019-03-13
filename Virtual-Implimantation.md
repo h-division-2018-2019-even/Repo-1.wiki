@@ -1,3 +1,7 @@
+# SUBSYSTEMS:
+#1. DIGGING AND MOVEMENT
+#3D Modelling
+
 # Bill of materials
 ## Seed sowing
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
