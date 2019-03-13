@@ -2,8 +2,13 @@
 
 **#1. DIGGING AND MOVEMENT**
 
-#3D Modelling
+**#3D Modelling**
+
+![](https://user-images.githubusercontent.com/46964727/54280099-aa02f700-45bc-11e9-8dcf-3ddbac32344e.png)
+
 ![](https://user-images.githubusercontent.com/46964727/54280037-83dd5700-45bc-11e9-8041-de3a7b014435.png)
+
+
 # Bill of materials
 ## Seed sowing
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
