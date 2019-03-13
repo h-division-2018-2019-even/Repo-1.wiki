@@ -36,7 +36,7 @@
 ![](https://user-images.githubusercontent.com/46991503/54281147-1a127c80-45bf-11e9-9688-9cff34430b9f.png)
 
 **Flow Chart**
-
+![](https://user-images.githubusercontent.com/46964727/54297467-f3fbd500-45dc-11e9-823e-16fddb2cc0eb.png)
 
 **4.SPRINKLING**
 
