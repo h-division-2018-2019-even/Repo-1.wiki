@@ -8,7 +8,7 @@
 
 ![](https://user-images.githubusercontent.com/46964727/54280037-83dd5700-45bc-11e9-8041-de3a7b014435.png)
 
-![]((https://user-images.githubusercontent.com/46964727/54280104-ab342400-45bc-11e9-809c-136868cee72a.png)
+![](https://user-images.githubusercontent.com/46964727/54280104-ab342400-45bc-11e9-809c-136868cee72a.png)
 
 **Circuit Diagram **
 # Bill of materials
