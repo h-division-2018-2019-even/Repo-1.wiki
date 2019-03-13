@@ -14,6 +14,7 @@
 ![](https://user-images.githubusercontent.com/46964727/54280371-55ac4700-45bd-11e9-99bd-ecfc0b8e1b7e.png)
 
 **Flow Chart**
+![](https://user-images.githubusercontent.com/46964727/54297399-c878ea80-45dc-11e9-8dc3-a4f63ec1a4f0.png)
 
 **2.Seed Sowing**
 
@@ -25,6 +26,8 @@
 
 **Circuit Diagram**
 ![](https://user-images.githubusercontent.com/46964727/54280632-edaa3080-45bd-11e9-85ba-4a43e4201966.png)
+
+**Flow Chart**
 
 **3.SOIL COVERING**
 
