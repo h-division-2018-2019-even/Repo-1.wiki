@@ -28,7 +28,7 @@
 ![](https://user-images.githubusercontent.com/46964727/54280632-edaa3080-45bd-11e9-85ba-4a43e4201966.png)
 
 **Flow Chart**
-![](https://user-images.githubusercontent.com/46964727/54297467-f3fbd500-45dc-11e9-823e-16fddb2cc0eb.png)
+![](https://user-images.githubusercontent.com/46964727/54297471-f4946b80-45dc-11e9-8b19-d2d9317b5310.png)
 
 **3.SOIL COVERING**
 
