@@ -32,8 +32,8 @@
 **3D Modelling**
 ![](https://user-images.githubusercontent.com/46991503/54281387-a45ae080-45bf-11e9-91f8-2b828d4135c7.png)
 
-
-Circuit Diagrams
+**Circuit Diagram**
+![]((https://user-images.githubusercontent.com/46991503/54281392-a755d100-45bf-11e9-92e7-f3b79f20cde9.png)
 
 # Bill of materials
 ## Seed sowing
