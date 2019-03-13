@@ -2,7 +2,7 @@
 
 ## Movement and Digging
 
-##3D Modelling
+## 3D Modelling
 
 ![](https://user-images.githubusercontent.com/46964727/54280099-aa02f700-45bc-11e9-8dcf-3ddbac32344e.png)
 
@@ -10,13 +10,16 @@
 
 ![](https://user-images.githubusercontent.com/46964727/54280104-ab342400-45bc-11e9-809c-136868cee72a.png)
 
-##Circuit Diagram 
+## Circuit Diagram 
+
 ![](https://user-images.githubusercontent.com/46964727/54280371-55ac4700-45bd-11e9-99bd-ecfc0b8e1b7e.png)
 
-##Flow Chart
+## Flow Chart
+
 ![](https://user-images.githubusercontent.com/46964727/54297399-c878ea80-45dc-11e9-8dc3-a4f63ec1a4f0.png)
 
-##Flow chart
+## Bill of materials
+
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |-----|-------------|-------------------------------------|------------------------|--------|------------------------|
 |1|Jumper wires|Male to Female and Female to Female|20|-|
@@ -25,29 +28,34 @@
 |4|Relay|-|2 channel relay|1|-|
 |5|DC motor|-|3 kgcm|2|-|
 
-#2.Seed Sowing
+# 2.Seed Sowing
 
-##3D Modelling
+## 3D Modelling
+
 ![](https://user-images.githubusercontent.com/46964727/54280627-eb47d680-45bd-11e9-8e06-b76367d1f35f.png)
 
-##Mechanism
+## Mechanism
+
 ![](https://user-images.githubusercontent.com/46964727/54282901-f81af900-45c2-11e9-909a-f748b6666e9e.jpg)
 
-##Circuit Diagram
+## Circuit Diagram
+
 ![](https://user-images.githubusercontent.com/46964727/54280632-edaa3080-45bd-11e9-85ba-4a43e4201966.png)
 
-##Flow Chart
+## Flow Chart
 ![](https://user-images.githubusercontent.com/46964727/54297471-f4946b80-45dc-11e9-8b19-d2d9317b5310.png)
 
-#3.SOIL COVERING
+# 3.SOIL COVERING
 
-##3D Modelling
+## 3D Modelling
+
 ![](https://user-images.githubusercontent.com/46991503/54281147-1a127c80-45bf-11e9-9688-9cff34430b9f.png)
 
-##Flow Chart
+## Flow Chart
+
 ![](https://user-images.githubusercontent.com/46964727/54297467-f3fbd500-45dc-11e9-823e-16fddb2cc0eb.png)
 
-##Flow chart
+## Bill of materials
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |-----|-------------|-------------------------------------|------------------------|--------|------------------------|
 |1|Sheet|Acrylic|strong,Tough|1|Cutting and welding|
@@ -81,10 +89,6 @@
 |4|Relay|-|2 channel relay|1|-|
 |5|DC motor|-|3 kgcm|2|-|
 
-## Sprinkling
-
-
-## Soil covering
 
 
 
