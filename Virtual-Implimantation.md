@@ -1,7 +1,9 @@
 # SUBSYSTEMS:
-#1. DIGGING AND MOVEMENT
-#3D Modelling
 
+**#1. DIGGING AND MOVEMENT**
+
+#3D Modelling
+![](https://user-images.githubusercontent.com/46964727/54280037-83dd5700-45bc-11e9-8041-de3a7b014435.png)
 # Bill of materials
 ## Seed sowing
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
