@@ -20,6 +20,7 @@
 ![](https://user-images.githubusercontent.com/46964727/54280627-eb47d680-45bd-11e9-8e06-b76367d1f35f.png)
 
 **Circuit Diagram**
+![](https://user-images.githubusercontent.com/46964727/54280632-edaa3080-45bd-11e9-85ba-4a43e4201966.png)
 
 # Bill of materials
 ## Seed sowing
