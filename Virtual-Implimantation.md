@@ -87,6 +87,10 @@
 
 ![](https://user-images.githubusercontent.com/46991503/54281392-a755d100-45bf-11e9-92e7-f3b79f20cde9.png)
 
+## Flow Chart
+
+
+
 ## Bill of materials
 
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
