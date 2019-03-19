@@ -109,16 +109,17 @@
 |4|Relay|-|2 channel relay|1|-|
 |5|DC motor|-|3 kgcm|2|-|
 |6|Stepper motor|-|28BYJ48|1|-|
-|7|Container|Acrylic sheet|Transparant,Strong, tough|1|Cutting and bending|
-|8|Nuts and bolts|Steel|-|20|-|
-|9|Relay|-|2 channel relay|1|-|
-|10|DC motor|-|3 kgcm|2|-|
-|11|DC motor|-|100 rpm|-|
-|12|Tank|plastic|-|1|-|
-|13|Tap|plastic|-|1|-|
-|14|IR sensor|-|-|1|-|
-|15|Sheet|Acrylic|strong,Tough|1|Cutting and welding|
-|16|Nuts and bolts|Steel|-|2|-|
+|7|stepper motor driver|-|ULN2003|1|-|
+|8|Container|Acrylic sheet|Transparant,Strong, tough|1|Cutting and bending|
+|9|Nuts and bolts|Steel|-|20|-|
+|10|Relay|-|2 channel relay|1|-|
+|11|DC motor|-|3 kgcm|2|-|
+|12|DC motor|-|100 rpm|-|
+|13|Tank|plastic|-|1|-|
+|14|Tap|plastic|-|1|-|
+|15|IR sensor|-|-|1|-|
+|16|Sheet|Acrylic|strong,Tough|1|Cutting and welding|
+|17|Nuts and bolts|Steel|-|2|-|
 
 
 
