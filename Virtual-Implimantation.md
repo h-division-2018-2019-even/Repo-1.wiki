@@ -101,6 +101,7 @@
 |4|IR sensor|-|-|1|-|
 
 ##Bill of materials
+
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |-----|-------------|-------------------------------------|------------------------|--------|------------------------|
 |1|Jumper wires|Male to Female and Female to Female|20|-|
