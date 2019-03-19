@@ -100,7 +100,25 @@
 |3|Tap|plastic|-|1|-|
 |4|IR sensor|-|-|1|-|
 
-
+##Bill of materials
+|Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
+|-----|-------------|-------------------------------------|------------------------|--------|------------------------|
+|1|Jumper wires|Male to Female and Female to Female|20|-|
+|2|Wifi module|-|ESP8266|1|-|
+|3|Breadboard|White plastic|440 points|1|-|
+|4|Relay|-|2 channel relay|1|-|
+|5|DC motor|-|3 kgcm|2|-|
+|6|Stepper motor|-|28BYJ48|1|-|
+|7|Container|Acrylic sheet|Transparant,Strong, tough|1|Cutting and bending|
+|8|Nuts and bolts|Steel|-|20|-|
+|9|Relay|-|2 channel relay|1|-|
+|10|DC motor|-|3 kgcm|2|-|
+|11|DC motor|-|100 rpm|-|
+|12|Tank|plastic|-|1|-|
+|13|Tap|plastic|-|1|-|
+|14|IR sensor|-|-|1|-|
+|15|Sheet|Acrylic|strong,Tough|1|Cutting and welding|
+|16|Nuts and bolts|Steel|-|2|-|
 
 
 
