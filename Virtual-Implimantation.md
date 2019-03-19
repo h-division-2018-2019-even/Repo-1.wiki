@@ -100,7 +100,7 @@
 |3|Tap|plastic|-|1|-|
 |4|IR sensor|-|-|1|-|
 
-##Bill of materials
+## Bill of materials
 
 |Sl.No|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication process if needed|
 |-----|-------------|-------------------------------------|------------------------|--------|------------------------|
