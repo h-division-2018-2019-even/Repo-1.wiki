@@ -123,5 +123,6 @@
 |17|Nuts and bolts|Steel|-|2|-|
 
 **INTEGRATED CIRCUIT**
+
 ![](https://user-images.githubusercontent.com/46964727/54595397-8a564d80-4a58-11e9-8316-feabff34ac51.png)
 
