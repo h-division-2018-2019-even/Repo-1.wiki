@@ -1,0 +1,1 @@
+     Problem identified is farmers feel it difficult to sow their whole field in one shot by conventional method. And also they  may not proper yield because of ineffective sowing of seeds and irrigation. So to find a solution to their problem we thought of building a bot which is able to dig the soil, sow the seeds, cover the soil and can irrigate the soil.   
