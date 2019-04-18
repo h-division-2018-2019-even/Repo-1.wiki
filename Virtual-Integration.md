@@ -2,7 +2,7 @@
 
 # Flow chart of entire system
 
-**INTEGRATED CIRCUIT**
+# Circuit diagram of entire subsystem
 
 ![](https://user-images.githubusercontent.com/46964727/54595397-8a564d80-4a58-11e9-8316-feabff34ac51.png)
 
