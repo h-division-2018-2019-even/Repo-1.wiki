@@ -11,7 +11,7 @@
 ![](https://user-images.githubusercontent.com/46964727/54280104-ab342400-45bc-11e9-809c-136868cee72a.png)
 
 ## Circuit Diagram 
-
+![](https://user-images.githubusercontent.com/46964727/56424487-1369da00-62ce-11e9-9c35-e2642e974b90.png)
 
 ## Flow Chart
 
