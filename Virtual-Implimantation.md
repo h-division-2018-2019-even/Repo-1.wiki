@@ -33,13 +33,9 @@
 
 ![](https://user-images.githubusercontent.com/46964727/54280627-eb47d680-45bd-11e9-8e06-b76367d1f35f.png)
 
-## Mechanism
-
-![](https://user-images.githubusercontent.com/46964727/54282901-f81af900-45c2-11e9-909a-f748b6666e9e.jpg)
 
 ## Circuit Diagram
 
-![](https://user-images.githubusercontent.com/46964727/54280632-edaa3080-45bd-11e9-85ba-4a43e4201966.png)
 
 ## Flow chart 
 
@@ -84,7 +80,6 @@
 
 ## Circuit Diagram
 
-![](https://user-images.githubusercontent.com/46991503/54281392-a755d100-45bf-11e9-92e7-f3b79f20cde9.png)
 
 ## Flow Chart
 
