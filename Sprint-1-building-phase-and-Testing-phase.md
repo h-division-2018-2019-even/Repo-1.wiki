@@ -9,7 +9,7 @@
 
 |subsystem 1|
 |--------------------------------------------------------------------|
-|-----------------|subsystem 2|subsystem 3|subsystem 4|
+||subsystem 2|subsystem 3|subsystem 4|
 |-----------------|--------------|--------------|---------------------|
 |Energy interaction|No|No|No|
 |Data interaction|No|Yes|No|
