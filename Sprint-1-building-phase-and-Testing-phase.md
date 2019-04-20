@@ -15,6 +15,13 @@ Comparison with subsystem 1
 |Material interaction|No|No|No|
 |spacial interaction|No|No|No|
 
+Explanation:
+* No Energy interaction between movement and Digging unit and sowing unit,Digging unit and Soil covering unit, Digging unit and Watering unit.
+* There should be some data interaction between all subsystems, means if one subsystem dose not work, next subsystem should stop working, even though there is no data interaction between some subsystems, there are connected if first subsystem does not automatically following  subsystems stops working.  
+* No Material Interaction between  movement and Digging unit and sowing unit,Digging unit and Soil covering unit, Digging unit and Watering unit.
+* No Spatial Interaction between  movement and Digging unit and sowing unit,movement and Digging unit and Soil covering unit, movement and Digging unit and Watering unit.
+
+
 ## Functionality test plan
 |Fabrication|Planned inputs for the function|Test procedure for checking function|Expected output for the function|Actual outputs after testing|pass/fail|
 |----------|------------------------|----------------------|-----------------------|-------------------------|----------|
