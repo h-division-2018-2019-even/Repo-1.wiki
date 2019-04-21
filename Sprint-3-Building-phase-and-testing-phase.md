@@ -15,3 +15,8 @@ Comparison with subsystem 3
 |Data interaction|No|Yes|No|
 |Material interaction|No|No|No|
 |spacial interaction|No|No|No|
+
+## sub-system 3-seed sowing
+
+
+![IMG-20190421-WA0019](https://user-images.githubusercontent.com/46991503/56473994-af434380-6490-11e9-8b56-a047bbe1e92c.jpg)
