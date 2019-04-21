@@ -4,7 +4,8 @@
 
 # Circuit diagram of entire subsystem
 
-![](https://user-images.githubusercontent.com/46964727/54595397-8a564d80-4a58-11e9-8316-feabff34ac51.png)
+
+![IMG-20190419-WA0015](https://user-images.githubusercontent.com/46991503/56473936-19a7b400-6490-11e9-8d1a-9aee9d051ecb.jpg)
 
 
 # Bill of materials
