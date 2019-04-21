@@ -81,6 +81,9 @@
 ## Circuit Diagram
 
 
+![IMG-20190419-WA0014](https://user-images.githubusercontent.com/46991503/56473919-c6cdfc80-648f-11e9-9306-70885e22aeaf.jpg)
+
+
 ## Flow Chart
 
 ![](https://user-images.githubusercontent.com/46964727/54337550-3eb93380-4655-11e9-987a-9dad4175e1be.png)
