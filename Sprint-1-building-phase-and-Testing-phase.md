@@ -22,7 +22,11 @@ Explanation:
 * No Material Interaction between  movement and Digging unit and sowing unit,Digging unit and Soil covering unit, Digging unit and Watering unit.
 * No Spatial Interaction between  movement and Digging unit and sowing unit,movement and Digging unit and Soil covering unit, movement and Digging unit and Watering unit.
 
-# Subsystem 1-
+# Subsystem 1-movement and digging
+
+
+![IMG-20190421-WA0022](https://user-images.githubusercontent.com/46991503/56473964-6e4b2f00-6490-11e9-92dd-3d4078150fe7.jpg)
+
 
 ## Functionality test plan
 |Fabrication|Planned inputs for the function|Test procedure for checking function|Expected output for the function|Actual outputs after testing|pass/fail|
