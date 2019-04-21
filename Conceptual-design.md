@@ -64,5 +64,8 @@ Design a seed sowing bot which sows the seeds at specific distance and is able t
 
 # Our selected design
 
-![IMG-20190421-WA0018](https://user-images.githubusercontent.com/46991637/56473617-76ed3680-648b-11e9-8a57-40362ef790fc.jpg)
+
+![IMG-20190421-WA0018](https://user-images.githubusercontent.com/46991637/56473693-51acf800-648c-11e9-8802-1811bcdc86f8.jpg)
+
+
 
