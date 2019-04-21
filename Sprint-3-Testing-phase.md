@@ -1,1 +1,0 @@
-# Subsystem: Sprinkling of water
