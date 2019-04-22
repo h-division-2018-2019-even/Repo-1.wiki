@@ -21,4 +21,8 @@ Comparison with subsystem 2
 ![sdda](https://user-images.githubusercontent.com/46991503/56502476-0a784300-6530-11e9-8286-d5cd7b885b0c.jpg)
 
 
+## Functionality test plan
+|Fabrication|Planned inputs for the function|Test procedure for checking function|Expected output for the function|Actual outputs after testing|pass/fail|
+|----------|------------------------|----------------------|-----------------------|-------------------------|----------|
+
 
