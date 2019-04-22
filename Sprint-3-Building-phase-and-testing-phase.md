@@ -18,9 +18,11 @@ Comparison with subsystem 3
 
 ## sub-system 3-seed sowing
 
+### storage
+
 
 ![IMG-20190421-WA0019](https://user-images.githubusercontent.com/46991503/56473994-af434380-6490-11e9-8b56-a047bbe1e92c.jpg)
 
-
+### Mechanism
 
 ![IMG-20190421-WA0023](https://user-images.githubusercontent.com/46991503/56474010-f7fafc80-6490-11e9-8bcf-d5dbbc514f38.jpg)
