@@ -3,7 +3,10 @@
 ## Fabrication Plan
 |Part|Off-the shelf part/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximate time needed for fabrication|
 |----|------------------------------|------------------|-----------------------------|----------------|
-|1|||||
+|1|base of the bot|steel|-|-|
+|2|wheels|-|-|-|
+|3|
+
 
 ## Interaction aspect details after building
 
