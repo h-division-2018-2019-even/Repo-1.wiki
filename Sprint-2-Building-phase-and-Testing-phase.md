@@ -15,3 +15,10 @@ Comparison with subsystem 2
 |Data interaction|No|Yes|No|
 |Material interaction|No|No|No|
 |spacial interaction|No|No|No|
+
+## sub-system - soil covering
+
+![sdda](https://user-images.githubusercontent.com/46991503/56502476-0a784300-6530-11e9-8286-d5cd7b885b0c.jpg)
+
+
+
