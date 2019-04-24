@@ -30,3 +30,8 @@ Comparison with subsystem 3
 ### Mechanism
 
 ![IMG-20190421-WA0023](https://user-images.githubusercontent.com/46991503/56474010-f7fafc80-6490-11e9-8bcf-d5dbbc514f38.jpg)
+
+## Functionality test plan
+||Planned inputs for the function|Test procedure for checking function|Excepted output|Actual outputs after testing|pass/fail|
+|--|----------------------|------------------------|----------------------|----------------------|----------|
+|1|
