@@ -4,11 +4,12 @@
 
 |Part|Off-the shelf part/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximate time needed for fabrication|
 |----|------------------------------|------------------|-----------------------------|----------------|
-|1| chassy |steel|-|-|
+|1| chassy |steel|Bended at edges|2 hours|
 |2|wheels|-|-|-|
 |3|Motor clamps|steel|-|-|
-|4|L-clamps|steel|-|-|
-|5|2 DC motor|-|-|-|
+|4|2 L-clamps|steel|bending|1 hour|
+|5|2 DC motor(60 rpm)|-|-|-|
+|6|2 Relays|-|-|-|
 
       This sub-system will consist of the 4 wheels connected to the base, two of which will be clamped, with to 60-rpm dc motors, to the rear of the base to allow for movement. The other two will be connected to pseudo shafts clamped to the front of the base. The motors will be connected to dual channel relays connected to the arduino and powered by battery. 
 
