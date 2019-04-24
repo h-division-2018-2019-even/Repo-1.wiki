@@ -3,7 +3,13 @@
 ## Fabrication Plan
 |Part|Off-the shelf part/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximate time needed for fabrication|
 |----|------------------------------|------------------|-----------------------------|----------------|
-|1|||||
+|1|PVC pipe|Polyvinyl chloride|Cutting it as per required measurment|1 hour|
+|2|PVC caps|Polyvinyl chloride|-|-|
+|3|3 Aluminium patti|Aluminium|Cutting and drilling(for holes)|3 hours|
+|4|U clamp|steel|-|-|
+|5|1 DC motor(10 rpm)|-|-|-|
+|6|1 relay|-|-|-|
+
 
 ## Interaction aspect details after building
 
@@ -25,5 +31,9 @@ Comparison with subsystem 1
 
 ||Planned inputs for the function|Test procedure for checking function|Excepted output|Actual outputs after testing|pass/fail|
 |--|----------------------|------------------------|----------------------|----------------------|----------|
+|1|Power|directly connecting to the adapter|Rotation|Rotation|pass|
+|2|power|After relay and aurdino connections, checking using adapter|Rotation|Rotation|pass|
+|3|power|Checking using blutooth model|Half Rotation clockwise and Half Rotation anticlockwise|-|fail|
+|4|power|Checking using blutooth model|Half Rotation clockwise and Half Rotation anticlockwise|Half Rotation clockwise and Half Rotation anticlockwise|pass|
 
 
