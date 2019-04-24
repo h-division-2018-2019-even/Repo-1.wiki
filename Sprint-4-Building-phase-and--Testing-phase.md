@@ -20,3 +20,10 @@ Comparison with subsystem 1
 
 
 ![IMG-20190421-WA0020](https://user-images.githubusercontent.com/46991503/56474024-21b42380-6491-11e9-9394-2654288fc585.jpg)
+
+## Functionality test plan
+
+||Planned inputs for the function|Test procedure for checking function|Excepted output|Actual outputs after testing|pass/fail|
+|--|----------------------|------------------------|----------------------|----------------------|----------|
+
+
