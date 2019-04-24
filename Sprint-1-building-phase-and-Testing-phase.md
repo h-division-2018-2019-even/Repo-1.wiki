@@ -1,11 +1,14 @@
 # Subsystems: Movement and digging
 
 ## Fabrication Plan
+
 |Part|Off-the shelf part/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximate time needed for fabrication|
 |----|------------------------------|------------------|-----------------------------|----------------|
-|1|base of the bot|steel|-|-|
+|1| chassy |steel|-|-|
 |2|wheels|-|-|-|
-|3|
+|3|Motor clamps|steel|-|-|
+|4|L-clamps|steel|-|-|
+|5|2 DC motor|-|-|-|
 
 
 ## Interaction aspect details after building
