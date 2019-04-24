@@ -3,7 +3,10 @@
 ## Fabrication Plan
 |Part|Off-the shelf part/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximate time needed for fabrication|
 |----|------------------------------|------------------|-----------------------------|----------------|
-|1|||||
+|1|Aluminium angle|Aluminium|Bending, driling|3 hours+ 1 hours|
+|2|Aluminium patti|Aluminium| Driling | 1 hour|
+|3|2 L-clamps|steel|joing both clamps| 1 hour|
+
 
 ## Interaction aspect details after building
 
@@ -22,7 +25,8 @@ Comparison with subsystem 2
 
 
 ## Functionality test plan
-|Fabrication|Planned inputs for the function|Test procedure for checking function|Expected output for the function|Actual outputs after testing|pass/fail|
-|----------|------------------------|----------------------|-----------------------|-------------------------|----------|
-
+||Planned inputs for the function|Test procedure for checking function|Excepted output|Actual outputs after testing|pass/fail|
+|--|----------------------|------------------------|----------------------|----------------------|----------|
+|1|checking on soil bed|covering of soil|covered of soil|fail|
+|2|checking on soil bed|covering of soil|covered of soil|pass|
 
