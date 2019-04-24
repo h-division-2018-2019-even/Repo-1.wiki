@@ -32,6 +32,12 @@ Comparison with subsystem 3
 ![IMG-20190421-WA0023](https://user-images.githubusercontent.com/46991503/56474010-f7fafc80-6490-11e9-8bcf-d5dbbc514f38.jpg)
 
 ## Functionality test plan
+
 ||Planned inputs for the function|Test procedure for checking function|Excepted output|Actual outputs after testing|pass/fail|
 |--|----------------------|------------------------|----------------------|----------------------|----------|
-|1|
+|1|Power|directly connecting to the adapter|Rotation|Rotation|pass|
+|2|power|After relay and aurdino connections, checking using adapter|Rotation|Rotation|pass|
+|3|power|Checking using blutooth model|Rotation|-|fail|
+|4|power|Checking using blutooth model|Rotation|Rotation|pass|
+
+
