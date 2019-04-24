@@ -3,7 +3,11 @@
 ## Fabrication Plan
 |Part|Off-the shelf part/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximate time needed for fabrication|
 |----|------------------------------|------------------|-----------------------------|----------------|
-|1|||||
+|1|Foam sheet||cutting and making it as circle|4 hours|
+|2|1 DC motor|-|-|-|
+|3|chassy|steel|making hole required for sowing|1 hour|
+|4|Funnel|plastic|-|-|
+|5|1 relay|-|-|-|
 
 ## Interaction aspect details after building
 
