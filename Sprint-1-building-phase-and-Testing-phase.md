@@ -10,6 +10,8 @@
 |4|L-clamps|steel|-|-|
 |5|2 DC motor|-|-|-|
 
+      This sub-system will consist of the 4 wheels connected to the base, two of which will be clamped, with to 60-rpm dc motors, to the rear of the base to allow for movement. The other two will be connected to pseudo shafts clamped to the front of the base. The motors will be connected to dual channel relays connected to the arduino and powered by battery. 
+
 
 ## Interaction aspect details after building
 
@@ -35,9 +37,12 @@ Explanation:
 
 
 ## Functionality test plan
-|Fabrication|Planned inputs for the function|Test procedure for checking function|Expected output for the function|Actual outputs after testing|pass/fail|
-|----------|------------------------|----------------------|-----------------------|-------------------------|----------|
 
+||Planned inputs for the function|Test procedure for checking function|Expected output for the function|Actual outputs after testing|pass/fail|
+|--|------------------------|----------------------|-----------------------|-------------------------|----------|
+|1|Power|directly connecting to the adapter|Movement|Movement|pass|
+|2|power|After relay and aurdino connections, checking using adapter|Movement|Movement|pass|
+|3|power|Checking using blutooth model|Movement|Movement|pass|
 
 
 
