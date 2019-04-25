@@ -2,6 +2,9 @@
 
 # Flow chart of entire system
 
+![Screenshot (14)](https://user-images.githubusercontent.com/46991637/56714441-6d492480-6752-11e9-8581-3b24ab0d7c58.png)
+
+
 # Circuit diagram of entire subsystem
 
 
