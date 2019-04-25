@@ -33,8 +33,13 @@ Explanation:
 
 # Subsystem 1-movement and digging
 
+## Movement
 
 ![IMG-20190421-WA0022](https://user-images.githubusercontent.com/46991503/56473964-6e4b2f00-6490-11e9-92dd-3d4078150fe7.jpg)
+
+## Digging
+
+![IMG-20190425-WA0022](https://user-images.githubusercontent.com/46991637/56715260-cade7080-6754-11e9-94e2-a44c5091784f.jpg)
 
 
 ## Functionality test plan
