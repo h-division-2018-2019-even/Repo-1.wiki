@@ -27,6 +27,6 @@ Comparison with subsystem 2
 ## Functionality test plan
 ||Planned inputs for the function|Test procedure for checking function|Excepted output|Actual outputs after testing|pass/fail|
 |--|----------------------|------------------------|----------------------|----------------------|----------|
-|1|checking on soil bed|covering of soil|covered of soil|fail|
-|2|checking on soil bed|covering of soil|covered of soil|pass|
+|1|checking on soil bed|covering of soil|covering of soil|improper covering|fail|
+|2|checking on soil bed|covering of soil|covering of soil|proper covering|pass|
 
