@@ -39,7 +39,7 @@
 
 ## Flow chart 
 
-![](https://user-images.githubusercontent.com/46964727/54297471-f4946b80-45dc-11e9-8b19-d2d9317b5310.png)
+![Screenshot (24)](https://user-images.githubusercontent.com/46991637/57197856-aae75200-6f89-11e9-86db-4152f7612fb2.png)
 
 
 ## Bill of materials
