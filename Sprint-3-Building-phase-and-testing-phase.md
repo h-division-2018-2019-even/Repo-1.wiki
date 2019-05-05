@@ -1,6 +1,7 @@
 # Subsystem: Seed sowing
 
 ## Fabrication Plan
+
 |Part|Off-the shelf part/custom-made or hand crafted part|Type of material|Fabrication process needed|Approximate time needed for fabrication|
 |----|------------------------------|------------------|-----------------------------|----------------|
 |1|Foam sheet||cutting and making it as circle|4 hours|
@@ -19,6 +20,25 @@ Comparison with subsystem 3
 |Data interaction|No|Yes|No|
 |Material interaction|No|No|No|
 |spacial interaction|No|No|No|
+
+# coding
+
+ else if(data=='1')
+
+   {
+
+      digitalWrite(12,LOW);
+
+   }
+
+   else if(data=='2')
+
+   {
+
+      digitalWrite(12,HIGH);
+
+   }
+
 
 ## sub-system 3-seed sowing
 
