@@ -70,7 +70,7 @@
 |Material Interaction|0|0|0|
 |Spatial Interaction|0|0|0|
 
-Explanation:
+Explaination:
 
 * No Energy interaction between movement and Digging unit and sowing unit,Digging unit and Soil covering unit, Digging unit and Watering unit.
 
@@ -89,7 +89,7 @@ Explanation:
 |Material Interaction|0|0|0|
 |Spatial Interaction|0|0|0|
 
-Explanation:
+Explaination:
 
 *No Energy interaction between sowing unit and movement and Digging unit, sowing unit and Soil covering unit, sowing unit and Watering unit.
 
@@ -107,7 +107,7 @@ Explanation:
 |Material Interaction|0|0|0|
 |Spatial Interaction|0|0|0|
 
-Explanation:
+Explaination:
 
 *No Energy interaction between Soil covering unit and movement and Digging unit, Soil covering unit and sowing unit, Soil covering unit and Watering unit.
 
@@ -125,7 +125,7 @@ Explanation:
 |Material Interaction|0|0|0|
 |Spatial Interaction|0|0|0|
 
-Explanation:
+Explaination:
 
 *No Energy interaction between Watering unit and movement and Digging unit,Watering unit and sowing unit, Watering unit and Soil covering unit and sowing unit.
 
@@ -134,3 +134,4 @@ Explanation:
 *No Material Interaction between  Watering unit and movement and Digging unit,Watering unit and sowing unit, Watering unit and Soil covering unit and sowing unit.
 
 *No Material Interaction between  Watering unit and movement and Digging unit,Watering unit and sowing unit, Watering unit and Soil covering unit and sowing unit.
+
