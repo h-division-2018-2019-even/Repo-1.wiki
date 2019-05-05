@@ -11,7 +11,9 @@
 |5|2 DC motor(60 rpm)|-|-|-|
 |6|2 Relays|-|-|-|
 
-      This sub-system will consist of the 4 wheels connected to the base, two of which will be clamped, with to 60-rpm dc motors, to the rear of the base to allow for movement. The other two will be connected to pseudo shafts clamped to the front of the base. The motors will be connected to dual channel relays connected to the arduino and powered by battery. 
+  * This sub-system will consist of the 4 wheels connected to the base, two of which will be clamped, with to 60-rpm dc 
+   motors, to the rear of the base to allow for movement. The other two will be connected to pseudo shafts clamped to the 
+   front of the base. The motors will be connected to dual channel relays connected to the arduino and powered by battery. 
 
 
 ## Interaction aspect details after building
