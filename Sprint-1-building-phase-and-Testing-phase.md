@@ -33,6 +33,45 @@ Explanation:
 * No Material Interaction between  movement and Digging unit and sowing unit,Digging unit and Soil covering unit, Digging unit and Watering unit.
 * No Spatial Interaction between  movement and Digging unit and sowing unit,movement and Digging unit and Soil covering unit, movement and Digging unit and Watering unit.
 
+# coding
+
+## Forward
+
+  if(data=='0')
+   {
+      digitalWrite(9,HIGH);
+      digitalWrite(10,LOW);
+      digitalWrite(5,HIGH);
+      digitalWrite(6,LOW);
+   }
+
+## Backward
+
+ else if(data=='6')
+   {
+    digitalWrite(9,LOW);
+    digitalWrite(10,HIGH);
+    digitalWrite(5,LOW);
+    digitalWrite(6,HIGH);
+  }
+
+## Right and left
+
+else if(data=='7')
+   {
+    digitalWrite(9,HIGH);
+    digitalWrite(10,LOW);
+    digitalWrite(5,HIGH);
+    digitalWrite(6,HIGH);
+   }
+   else if(data=='8')
+   {
+    digitalWrite(9,HIGH);
+    digitalWrite(10,HIGH);
+    digitalWrite(5,HIGH);
+    digitalWrite(6,LOW);
+   }
+
 # Subsystem 1-movement and digging
 
 ## Movement
