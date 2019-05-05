@@ -97,6 +97,22 @@ else if(data=='7')
 
    }
 
+## stop
+
+ else if(data=='9')
+
+   {
+
+    digitalWrite(9,HIGH);
+
+    digitalWrite(10,HIGH);
+
+    digitalWrite(5,HIGH);
+
+    digitalWrite(6,HIGH);
+
+   }
+
 # Subsystem 1-movement and digging
 
 ## Movement
