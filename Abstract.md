@@ -1,10 +1,10 @@
     
 
 
-    *  Problem identified is farmers feel it difficult to sow their whole field in one shot by conventional method. And 
-  also they  may not proper yield because of ineffective sowing of seeds and irrigation. So to find a solution to their 
-  problem we thought of building a bot which is able to dig the soil, sow the seeds, cover the soil and can irrigate the 
-  soil. 
+   * Problem identified is farmers feel it difficult to sow their whole field in one shot by conventional method. And 
+   also they  may not proper yield because of ineffective sowing of seeds and irrigation. So to find a solution to their 
+   problem we thought of building a bot which is able to dig the soil, sow the seeds, cover the soil and can irrigate the 
+   soil. 
 
    * The bot that we prepared under this title is a prototype of how the seed sowing process can be carried out efficiently 
   without much human effort. It is a simple manifestation of basic principles  dc motors  performing simple operations . 
