@@ -71,12 +71,17 @@
 |Spatial Interaction|0|0|0|
 
 Explanation:
+
 * No Energy interaction between movement and Digging unit and sowing unit,Digging unit and Soil covering unit, Digging unit and Watering unit.
+
 * There should be some data interaction between all subsystems, means if one subsystem dose not work, next subsystem should stop working.
+
 * No Material Interaction between  movement and Digging unit and sowing unit,Digging unit and Soil covering unit, Digging unit and Watering unit.
+
 * No Spatial Interaction between  movement and Digging unit and sowing unit,movement and Digging unit and Soil covering unit, movement and Digging unit and Watering unit.
 
-# Comparision with subsystem Sowing unit(2)                                             
+# Comparision with subsystem Sowing unit(2)  
+                                           
 |                  |movement and Digging unit(1)|Soil covering unit(3)|Watering unit(4)|
 |------------------|---------------|---------------------|----------------|   
 |Energy Interaction|0|0|0|
@@ -85,8 +90,11 @@ Explanation:
 |Spatial Interaction|0|0|0|
 
 Explanation:
+
 *No Energy interaction between sowing unit and movement and Digging unit, sowing unit and Soil covering unit, sowing unit and Watering unit.
+
 *There should be some data interaction between all subsystems, means if one subsystem dose not work, next subsystem should stop working.
+
 *No Material Interaction between sowing unit and movement and Digging unit, sowing unit and Soil covering unit, sowing unit and Watering unit. 
 **No Material Interaction between sowing unit and movement and Digging unit, sowing unit and Soil covering unit, sowing unit and Watering unit. 
 
