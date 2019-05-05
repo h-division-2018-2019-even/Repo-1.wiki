@@ -37,6 +37,8 @@
 
 ## Circuit Diagram
 
+![IMG-20190419-WA0014](https://user-images.githubusercontent.com/46991637/57198296-ae310c80-6f8e-11e9-9fc9-a3a614fdf483.jpg)
+
 
 ## Flow chart 
 
