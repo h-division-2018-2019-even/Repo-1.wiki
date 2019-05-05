@@ -22,6 +22,38 @@ Comparison with subsystem 1
 |Material interaction|No|No|No|
 |spacial interaction|No|No|No|
 
+# coding
+
+  else if(data=='3')
+
+   {
+
+      digitalWrite(2,HIGH);
+
+      digitalWrite(3,LOW);
+
+   }
+
+   else if(data=='4')
+
+   {
+
+      digitalWrite(2,LOW);
+
+      digitalWrite(3,HIGH);
+
+   }
+
+   else if(data=='5')
+
+   {
+
+      digitalWrite(2,LOW);
+
+      digitalWrite(3,LOW);
+
+   }
+
 ## subsystem - Watering
 
 
